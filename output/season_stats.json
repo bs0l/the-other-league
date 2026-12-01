@@ -4169,13 +4169,25 @@
     },
     "biggestBlowoutTwoWeek": null,
     "longestWinStreak": {
-      "owner": "Bill Solecki",
+      "owner": "Ben Bingert",
       "length": 6,
       "owners": [
+        "Ben Bingert",
         "Bill Solecki"
       ],
-      "tied": false,
+      "tied": true,
       "streaks": [
+        {
+          "owner": "Ben Bingert",
+          "weeks": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         {
           "owner": "Bill Solecki",
           "weeks": [
@@ -4191,7 +4203,7 @@
     },
     "longestLossStreak": {
       "owner": "Joe Jaramillo",
-      "length": 9,
+      "length": 10,
       "owners": [
         "Joe Jaramillo"
       ],
@@ -4208,7 +4220,8 @@
             8,
             9,
             10,
-            11
+            11,
+            12
           ]
         }
       ]
@@ -4245,35 +4258,19 @@
       ]
     },
     "mostWeeklyLowScores": {
-      "owner": "Bethany Bingert",
+      "owner": "Joe Jaramillo",
       "owners": [
-        "Bethany Bingert",
-        "Joe Jaramillo",
-        "Randell Crawford"
+        "Joe Jaramillo"
       ],
-      "count": 3,
-      "tied": true,
+      "count": 4,
+      "tied": false,
       "games": [
-        {
-          "owner": "Randell Crawford",
-          "week": 1,
-          "matchupPeriodId": 1,
-          "teamId": 10,
-          "score": 87.78
-        },
         {
           "owner": "Joe Jaramillo",
           "week": 3,
           "matchupPeriodId": 3,
           "teamId": 4,
           "score": 103.9
-        },
-        {
-          "owner": "Bethany Bingert",
-          "week": 4,
-          "matchupPeriodId": 4,
-          "teamId": 3,
-          "score": 109.42
         },
         {
           "owner": "Joe Jaramillo",
@@ -4290,39 +4287,18 @@
           "score": 112.68
         },
         {
-          "owner": "Bethany Bingert",
-          "week": 8,
-          "matchupPeriodId": 8,
-          "teamId": 3,
-          "score": 102.8
-        },
-        {
-          "owner": "Bethany Bingert",
-          "week": 9,
-          "matchupPeriodId": 9,
-          "teamId": 3,
-          "score": 113.1
-        },
-        {
-          "owner": "Randell Crawford",
-          "week": 10,
-          "matchupPeriodId": 10,
-          "teamId": 10,
-          "score": 99.36
-        },
-        {
-          "owner": "Randell Crawford",
-          "week": 11,
-          "matchupPeriodId": 11,
-          "teamId": 10,
-          "score": 109.22
+          "owner": "Joe Jaramillo",
+          "week": 12,
+          "matchupPeriodId": 12,
+          "teamId": 4,
+          "score": 101.2
         }
       ]
     },
     "bestBenchWarmers": {
       "owner": "Ben Bingert",
       "teamName": "LOOK AT THIS GRAPH",
-      "benchPoints": 591.8000000000001
+      "benchPoints": 652.14
     },
     "playoffPayouts": [],
     "keeperAnalysis": {
@@ -4332,25 +4308,23 @@
           "player": "Lamar Jackson",
           "roundKept": 3,
           "pointsScored": 158.16,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
-          "droppedMidSeason": false,
-          "lastActiveWeek": null,
+          "roundAvgPoints": 252.06,
+          "pointsVsAvg": -93.9,
+          "pointsVsAvgPct": -0.3725,
+          "verdict": "BUST",
+          "droppedMidSeason": true,
+          "lastActiveWeek": 5,
           "note": null
         },
         {
           "owner": "Mike Kovacs",
           "player": "Ja'Marr Chase",
           "roundKept": 4,
-          "pointsScored": 403.8,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 408.8,
+          "roundAvgPoints": 261.46,
+          "pointsVsAvg": 147.34,
+          "pointsVsAvgPct": 0.5635,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4359,12 +4333,11 @@
           "owner": "Randell Crawford",
           "player": "DeVonta Smith",
           "roundKept": 5,
-          "pointsScored": 156.2,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 242.2,
+          "roundAvgPoints": 262.48,
+          "pointsVsAvg": -20.28,
+          "pointsVsAvgPct": -0.0773,
+          "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4373,12 +4346,11 @@
           "owner": "Nikkole Cummins",
           "player": "Chris Olave",
           "roundKept": 6,
-          "pointsScored": 333.2,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 373.0,
+          "roundAvgPoints": 297.38,
+          "pointsVsAvg": 75.62,
+          "pointsVsAvgPct": 0.2543,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4388,25 +4360,23 @@
           "player": "Brock Bowers",
           "roundKept": 6,
           "pointsScored": 299.6,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
-          "droppedMidSeason": false,
-          "lastActiveWeek": null,
+          "roundAvgPoints": 297.38,
+          "pointsVsAvg": 2.22,
+          "pointsVsAvgPct": 0.0075,
+          "verdict": "AVERAGE",
+          "droppedMidSeason": true,
+          "lastActiveWeek": 11,
           "note": null
         },
         {
           "owner": "Carl Cummins",
           "player": "Joe Burrow",
           "roundKept": 7,
-          "pointsScored": 504.4,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 542.68,
+          "roundAvgPoints": 238.45,
+          "pointsVsAvg": 304.23,
+          "pointsVsAvgPct": 1.2759,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4415,12 +4385,11 @@
           "owner": "Daniel Keating",
           "player": "Cam Skattebo",
           "roundKept": 8,
-          "pointsScored": 206.8,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 221.4,
+          "roundAvgPoints": 272.69,
+          "pointsVsAvg": -51.29,
+          "pointsVsAvgPct": -0.1881,
+          "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4429,12 +4398,11 @@
           "owner": "Bill Solecki",
           "player": "Chase Brown",
           "roundKept": 9,
-          "pointsScored": 276.6,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 284.6,
+          "roundAvgPoints": 240.91,
+          "pointsVsAvg": 43.69,
+          "pointsVsAvgPct": 0.1814,
+          "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4443,12 +4411,11 @@
           "owner": "Pete Solecki",
           "player": "Tyler Warren",
           "roundKept": 9,
-          "pointsScored": 179.4,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 204.0,
+          "roundAvgPoints": 240.91,
+          "pointsVsAvg": -36.91,
+          "pointsVsAvgPct": -0.1532,
+          "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4457,12 +4424,11 @@
           "owner": "Bill Solecki",
           "player": "Matthew Stafford",
           "roundKept": 10,
-          "pointsScored": 325.24,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 332.44,
+          "roundAvgPoints": 181.38,
+          "pointsVsAvg": 151.06,
+          "pointsVsAvgPct": 0.8328,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -4472,25 +4438,23 @@
           "player": "Brock Purdy",
           "roundKept": 12,
           "pointsScored": 450.32,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
-          "droppedMidSeason": false,
-          "lastActiveWeek": null,
+          "roundAvgPoints": 163.39,
+          "pointsVsAvg": 286.93,
+          "pointsVsAvgPct": 1.7561,
+          "verdict": "STEAL",
+          "droppedMidSeason": true,
+          "lastActiveWeek": 12,
           "note": null
         },
         {
           "owner": "Daniel Keating",
           "player": "Caleb Williams",
           "roundKept": 12,
-          "pointsScored": 249.36,
-          "pointsThroughWeek": 12,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 299.96,
+          "roundAvgPoints": 163.39,
+          "pointsVsAvg": 136.57,
+          "pointsVsAvgPct": 0.8359,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null

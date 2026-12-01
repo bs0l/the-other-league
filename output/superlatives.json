@@ -112,6 +112,17 @@
         "matchupPeriodId": 15
       },
       {
+        "score": 210.36,
+        "team": "LOOK AT THIS GRAPH",
+        "teamId": 5,
+        "owner": "Ben Bingert",
+        "opponent": "FC Baseball",
+        "opponentScore": 152.94,
+        "year": 2026,
+        "week": 12,
+        "matchupPeriodId": 12
+      },
+      {
         "score": 204.98,
         "team": "Titty Sprinkles",
         "teamId": 7,
@@ -121,17 +132,6 @@
         "year": 2026,
         "week": 4,
         "matchupPeriodId": 4
-      },
-      {
-        "score": 204.36,
-        "team": "Tommy F'n Cutlets",
-        "teamId": 3,
-        "owner": "Sal DeRose",
-        "opponent": "We Tried Our Best",
-        "opponentScore": 150.3,
-        "year": 2024,
-        "week": 15,
-        "matchupPeriodId": 14
       }
     ],
     "top10LowestScores": [
@@ -550,6 +550,17 @@
         "matchupPeriodId": 9
       },
       {
+        "score": 210.36,
+        "team": "LOOK AT THIS GRAPH",
+        "teamId": 5,
+        "owner": "Ben Bingert",
+        "opponent": "FC Baseball",
+        "opponentScore": 152.94,
+        "year": 2026,
+        "week": 12,
+        "matchupPeriodId": 12
+      },
+      {
         "score": 204.98,
         "team": "Titty Sprinkles",
         "teamId": 7,
@@ -559,6 +570,17 @@
         "year": 2026,
         "week": 4,
         "matchupPeriodId": 4
+      },
+      {
+        "score": 196.4,
+        "team": "Titty Sprinkles",
+        "teamId": 7,
+        "owner": "Carl Cummins",
+        "opponent": "We Tried Our Best",
+        "opponentScore": 171.68,
+        "year": 2026,
+        "week": 12,
+        "matchupPeriodId": 12
       },
       {
         "score": 195.4,
@@ -581,28 +603,6 @@
         "year": 2021,
         "week": 5,
         "matchupPeriodId": 5
-      },
-      {
-        "score": 192.16,
-        "team": "Titty Sprinkles",
-        "teamId": 7,
-        "owner": "Carl Cummins",
-        "opponent": "Why Was I on the 415 Shuttle?",
-        "opponentScore": 168.34,
-        "year": 2026,
-        "week": 10,
-        "matchupPeriodId": 10
-      },
-      {
-        "score": 191.54,
-        "team": "Takin the Browns to Super Bowl",
-        "teamId": 2,
-        "owner": "Mike Kovacs",
-        "opponent": "Chili's Eat Fresh",
-        "opponentScore": 174.46,
-        "year": 2024,
-        "week": 8,
-        "matchupPeriodId": 8
       }
     ],
     "top10LowestScores": [

@@ -119,7 +119,7 @@
       },
       {
         "player": "Chiefs D/ST",
-        "count": 4
+        "count": 5
       },
       {
         "player": "Jalen Coker",
@@ -4366,12 +4366,29 @@
             ]
           },
           {
+            "player": "Omar Cooper Jr.",
+            "teamCount": 3,
+            "teams": [
+              "Carl Cummins",
+              "Mike Kovacs",
+              "Joe Jaramillo"
+            ]
+          },
+          {
             "player": "Kenny Gainwell",
             "teamCount": 3,
             "teams": [
               "Bill Solecki",
               "Daniel Keating",
               "Ben Bingert"
+            ]
+          },
+          {
+            "player": "Chris Rodriguez Jr.",
+            "teamCount": 2,
+            "teams": [
+              "Carl Cummins",
+              "Nikkole Cummins"
             ]
           },
           {
@@ -4527,6 +4544,14 @@
             ]
           },
           {
+            "player": "Jordan Mason",
+            "teamCount": 2,
+            "teams": [
+              "Mike Kovacs",
+              "Ben Bingert"
+            ]
+          },
+          {
             "player": "Chris Boswell",
             "teamCount": 2,
             "teams": [
@@ -4540,14 +4565,6 @@
             "teams": [
               "Bill Solecki",
               "Randell Crawford"
-            ]
-          },
-          {
-            "player": "Omar Cooper Jr.",
-            "teamCount": 2,
-            "teams": [
-              "Carl Cummins",
-              "Mike Kovacs"
             ]
           },
           {
@@ -4573,17 +4590,41 @@
               "Mike Kovacs",
               "Daniel Keating"
             ]
+          },
+          {
+            "player": "Dylan Sampson",
+            "teamCount": 2,
+            "teams": [
+              "Ben Bingert",
+              "Joe Jaramillo"
+            ]
+          },
+          {
+            "player": "Joe Milton",
+            "teamCount": 2,
+            "teams": [
+              "Bill Solecki",
+              "Nikkole Cummins"
+            ]
+          },
+          {
+            "player": "Commanders D/ST",
+            "teamCount": 2,
+            "teams": [
+              "Nikkole Cummins",
+              "Pete Solecki"
+            ]
           }
         ],
         "teamTally": {
+          "Nikkole Cummins": 6,
           "Carl Cummins": 4,
-          "Pete Solecki": 2,
-          "Joe Jaramillo": 2,
+          "Pete Solecki": 3,
+          "Joe Jaramillo": 4,
           "Bill Solecki": 6,
           "Daniel Keating": 7,
           "Mike Kovacs": 4,
-          "Nikkole Cummins": 4,
-          "Ben Bingert": 3,
+          "Ben Bingert": 4,
           "Randell Crawford": 2
         },
         "sameWeekAddsFlagged": 3
@@ -4595,12 +4636,12 @@
       "Ray Engleking": 34,
       "Bill Solecki": 79,
       "Mike Kovacs": 58,
-      "Pete Solecki": 34,
+      "Pete Solecki": 35,
       "Sal DeRose": 30,
-      "Joe Jaramillo": 49,
+      "Joe Jaramillo": 51,
       "Randell Crawford": 19,
-      "Ben Bingert": 29,
-      "Nikkole Cummins": 4
+      "Ben Bingert": 30,
+      "Nikkole Cummins": 6
     },
     "allTimeSameWeekAddsFlagged": 10
   },
@@ -4725,7 +4766,7 @@
         },
         {
           "player": "Chiefs D/ST",
-          "count": 4
+          "count": 5
         },
         {
           "player": "Jalen Coker",
@@ -8355,12 +8396,29 @@
               ]
             },
             {
+              "player": "Omar Cooper Jr.",
+              "teamCount": 3,
+              "teams": [
+                "Carl Cummins",
+                "Mike Kovacs",
+                "Joe Jaramillo"
+              ]
+            },
+            {
               "player": "Kenny Gainwell",
               "teamCount": 3,
               "teams": [
                 "Bill Solecki",
                 "Daniel Keating",
                 "Ben Bingert"
+              ]
+            },
+            {
+              "player": "Chris Rodriguez Jr.",
+              "teamCount": 2,
+              "teams": [
+                "Carl Cummins",
+                "Nikkole Cummins"
               ]
             },
             {
@@ -8516,6 +8574,14 @@
               ]
             },
             {
+              "player": "Jordan Mason",
+              "teamCount": 2,
+              "teams": [
+                "Mike Kovacs",
+                "Ben Bingert"
+              ]
+            },
+            {
               "player": "Chris Boswell",
               "teamCount": 2,
               "teams": [
@@ -8529,14 +8595,6 @@
               "teams": [
                 "Bill Solecki",
                 "Randell Crawford"
-              ]
-            },
-            {
-              "player": "Omar Cooper Jr.",
-              "teamCount": 2,
-              "teams": [
-                "Carl Cummins",
-                "Mike Kovacs"
               ]
             },
             {
@@ -8562,17 +8620,41 @@
                 "Mike Kovacs",
                 "Daniel Keating"
               ]
+            },
+            {
+              "player": "Dylan Sampson",
+              "teamCount": 2,
+              "teams": [
+                "Ben Bingert",
+                "Joe Jaramillo"
+              ]
+            },
+            {
+              "player": "Joe Milton",
+              "teamCount": 2,
+              "teams": [
+                "Bill Solecki",
+                "Nikkole Cummins"
+              ]
+            },
+            {
+              "player": "Commanders D/ST",
+              "teamCount": 2,
+              "teams": [
+                "Nikkole Cummins",
+                "Pete Solecki"
+              ]
             }
           ],
           "teamTally": {
+            "Nikkole Cummins": 6,
             "Carl Cummins": 4,
-            "Pete Solecki": 2,
-            "Joe Jaramillo": 2,
+            "Pete Solecki": 3,
+            "Joe Jaramillo": 4,
             "Bill Solecki": 6,
             "Daniel Keating": 7,
             "Mike Kovacs": 4,
-            "Nikkole Cummins": 4,
-            "Ben Bingert": 3,
+            "Ben Bingert": 4,
             "Randell Crawford": 2
           },
           "sameWeekAddsFlagged": 3
@@ -8584,12 +8666,12 @@
         "Ray Engleking": 27,
         "Bill Solecki": 57,
         "Mike Kovacs": 38,
-        "Pete Solecki": 28,
+        "Pete Solecki": 29,
         "Sal DeRose": 22,
-        "Joe Jaramillo": 40,
+        "Joe Jaramillo": 42,
         "Randell Crawford": 17,
-        "Ben Bingert": 27,
-        "Nikkole Cummins": 4
+        "Ben Bingert": 28,
+        "Nikkole Cummins": 6
       },
       "allTimeSameWeekAddsFlagged": 9
     }

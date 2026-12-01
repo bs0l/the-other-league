@@ -4580,15 +4580,15 @@
       ]
     },
     "Joe Jaramillo": {
-      "wins": 12,
+      "wins": 13,
       "losses": 6,
       "ties": 0,
-      "winPercentage": 0.6666666666666666,
-      "totalGames": 18,
-      "pointsFor": 2384.5600000000004,
-      "pointsAgainst": 2043.2000000000003,
-      "avgPointsFor": 119.228,
-      "avgPointsAgainst": 102.16000000000001,
+      "winPercentage": 0.6842105263157895,
+      "totalGames": 19,
+      "pointsFor": 2517.78,
+      "pointsAgainst": 2144.4,
+      "avgPointsFor": 119.8942857142857,
+      "avgPointsAgainst": 102.11428571428571,
       "highestScore": 193.88,
       "lowestScore": 73.16,
       "biggestWin": 99.14000000000001,
@@ -4596,7 +4596,7 @@
       "longestWinStreak": 4,
       "currentStreak": {
         "type": "WIN",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -5126,6 +5126,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 9,
+            "teamName": "Why Was I on the 415 Shuttle?",
+            "owner": "Daniel Keating",
+            "score": 133.22,
+            "weeklyScores": [
+              133.22
+            ]
+          },
+          "away": {
+            "teamId": 4,
+            "teamName": "Fran Tarkenton",
+            "owner": "Joe Jaramillo",
+            "score": 101.2,
+            "weeklyScores": [
+              101.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -11399,21 +11428,21 @@
     },
     "Nikkole Cummins": {
       "wins": 1,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
-      "winPercentage": 1.0,
-      "totalGames": 1,
-      "pointsFor": 157.84,
-      "pointsAgainst": 139.72,
-      "avgPointsFor": 157.84,
-      "avgPointsAgainst": 139.72,
+      "winPercentage": 0.5,
+      "totalGames": 2,
+      "pointsFor": 297.74,
+      "pointsAgainst": 298.06,
+      "avgPointsFor": 148.87,
+      "avgPointsAgainst": 149.03,
       "highestScore": 157.84,
-      "lowestScore": 157.84,
+      "lowestScore": 139.9,
       "biggestWin": 18.120000000000005,
       "closestWin": 18.120000000000005,
       "longestWinStreak": 1,
       "currentStreak": {
-        "type": "WIN",
+        "type": "LOSS",
         "length": 1
       },
       "matchups": [
@@ -11442,6 +11471,35 @@
             "score": 139.72,
             "weeklyScores": [
               139.72
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 8,
+            "teamName": "Lights, Camera, NO Jackson",
+            "owner": "Nikkole Cummins",
+            "score": 158.34,
+            "weeklyScores": [
+              158.34
+            ]
+          },
+          "away": {
+            "teamId": 2,
+            "teamName": "Waddle and Come Chase Maye",
+            "owner": "Mike Kovacs",
+            "score": 139.9,
+            "weeklyScores": [
+              139.9
             ]
           },
           "winner": "HOME"
@@ -23031,22 +23089,22 @@
       ]
     },
     "Bethany Bingert": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "ties": 0,
-      "winPercentage": 0.0,
-      "totalGames": 1,
-      "pointsFor": 172.1,
-      "pointsAgainst": 175.76,
-      "avgPointsFor": 172.1,
-      "avgPointsAgainst": 175.76,
-      "highestScore": 172.1,
+      "winPercentage": 0.5,
+      "totalGames": 2,
+      "pointsFor": 382.46000000000004,
+      "pointsAgainst": 328.7,
+      "avgPointsFor": 191.23000000000002,
+      "avgPointsAgainst": 164.35,
+      "highestScore": 210.36,
       "lowestScore": 172.1,
-      "biggestWin": 0,
-      "closestWin": 0,
-      "longestWinStreak": 0,
+      "biggestWin": 57.420000000000016,
+      "closestWin": 57.420000000000016,
+      "longestWinStreak": 1,
       "currentStreak": {
-        "type": "LOSS",
+        "type": "WIN",
         "length": 1
       },
       "matchups": [
@@ -23075,6 +23133,35 @@
             "score": 175.76,
             "weeklyScores": [
               175.76
+            ]
+          },
+          "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 3,
+            "teamName": "FC Baseball",
+            "owner": "Bethany Bingert",
+            "score": 152.94,
+            "weeklyScores": [
+              152.94
+            ]
+          },
+          "away": {
+            "teamId": 5,
+            "teamName": "LOOK AT THIS GRAPH",
+            "owner": "Ben Bingert",
+            "score": 210.36,
+            "weeklyScores": [
+              210.36
             ]
           },
           "winner": "AWAY"
@@ -25764,22 +25851,22 @@
     },
     "Carl Cummins": {
       "wins": 11,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "winPercentage": 0.55,
-      "totalGames": 20,
-      "pointsFor": 2878.28,
-      "pointsAgainst": 2780.3199999999997,
-      "avgPointsFor": 115.1312,
-      "avgPointsAgainst": 111.21279999999997,
-      "highestScore": 167.46,
+      "winPercentage": 0.5238095238095238,
+      "totalGames": 21,
+      "pointsFor": 3049.96,
+      "pointsAgainst": 2976.72,
+      "avgPointsFor": 117.30615384615385,
+      "avgPointsAgainst": 114.48923076923074,
+      "highestScore": 171.68,
       "lowestScore": 59.0,
       "biggestWin": 57.239999999999995,
       "closestWin": 10.700000000000003,
       "longestWinStreak": 4,
       "currentStreak": {
         "type": "LOSS",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -26376,6 +26463,35 @@
             ]
           },
           "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 6,
+            "teamName": "We Tried Our Best",
+            "owner": "Pete Solecki",
+            "score": 171.68,
+            "weeklyScores": [
+              171.68
+            ]
+          },
+          "away": {
+            "teamId": 7,
+            "teamName": "Titty Sprinkles",
+            "owner": "Carl Cummins",
+            "score": 196.4,
+            "weeklyScores": [
+              196.4
+            ]
+          },
+          "winner": "AWAY"
         }
       ]
     },
@@ -31468,23 +31584,23 @@
       ]
     },
     "Pete Solecki": {
-      "wins": 9,
+      "wins": 10,
       "losses": 11,
       "ties": 0,
-      "winPercentage": 0.45,
-      "totalGames": 20,
-      "pointsFor": 2780.3199999999997,
-      "pointsAgainst": 2878.28,
-      "avgPointsFor": 111.21279999999997,
-      "avgPointsAgainst": 115.1312,
-      "highestScore": 166.12,
+      "winPercentage": 0.47619047619047616,
+      "totalGames": 21,
+      "pointsFor": 2976.72,
+      "pointsAgainst": 3049.96,
+      "avgPointsFor": 114.48923076923074,
+      "avgPointsAgainst": 117.30615384615385,
+      "highestScore": 196.4,
       "lowestScore": 57.0,
       "biggestWin": 58.339999999999975,
       "closestWin": 15.439999999999998,
       "longestWinStreak": 4,
       "currentStreak": {
         "type": "WIN",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -32081,6 +32197,35 @@
             ]
           },
           "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 6,
+            "teamName": "We Tried Our Best",
+            "owner": "Pete Solecki",
+            "score": 171.68,
+            "weeklyScores": [
+              171.68
+            ]
+          },
+          "away": {
+            "teamId": 7,
+            "teamName": "Titty Sprinkles",
+            "owner": "Carl Cummins",
+            "score": 196.4,
+            "weeklyScores": [
+              196.4
+            ]
+          },
+          "winner": "AWAY"
         }
       ]
     },
@@ -38576,14 +38721,14 @@
     },
     "Randell Crawford": {
       "wins": 8,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "winPercentage": 0.4444444444444444,
-      "totalGames": 18,
-      "pointsFor": 2090.36,
-      "pointsAgainst": 2124.42,
-      "avgPointsFor": 110.01894736842105,
-      "avgPointsAgainst": 111.81157894736843,
+      "winPercentage": 0.42105263157894735,
+      "totalGames": 19,
+      "pointsFor": 2212.9,
+      "pointsAgainst": 2280.0,
+      "avgPointsFor": 110.64500000000001,
+      "avgPointsAgainst": 114.0,
       "highestScore": 182.56,
       "lowestScore": 66.04,
       "biggestWin": 62.32000000000001,
@@ -38591,7 +38736,7 @@
       "longestWinStreak": 3,
       "currentStreak": {
         "type": "LOSS",
-        "length": 2
+        "length": 3
       },
       "matchups": [
         {
@@ -39118,6 +39263,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 10,
+            "teamName": "Pop Rockin' Beats",
+            "owner": "Randell Crawford",
+            "score": 155.58,
+            "weeklyScores": [
+              155.58
+            ]
+          },
+          "away": {
+            "teamId": 1,
+            "teamName": "Kraft Mc-njigba Chase",
+            "owner": "Bill Solecki",
+            "score": 122.54,
+            "weeklyScores": [
+              122.54
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -43824,15 +43998,15 @@
       ]
     },
     "Bill Solecki": {
-      "wins": 10,
+      "wins": 11,
       "losses": 8,
       "ties": 0,
-      "winPercentage": 0.5555555555555556,
-      "totalGames": 18,
-      "pointsFor": 2124.42,
-      "pointsAgainst": 2090.36,
-      "avgPointsFor": 111.81157894736843,
-      "avgPointsAgainst": 110.01894736842105,
+      "winPercentage": 0.5789473684210527,
+      "totalGames": 19,
+      "pointsFor": 2280.0,
+      "pointsAgainst": 2212.9,
+      "avgPointsFor": 114.0,
+      "avgPointsAgainst": 110.64500000000001,
       "highestScore": 180.72,
       "lowestScore": 66.24,
       "biggestWin": 73.22,
@@ -43840,7 +44014,7 @@
       "longestWinStreak": 3,
       "currentStreak": {
         "type": "WIN",
-        "length": 2
+        "length": 3
       },
       "matchups": [
         {
@@ -44367,6 +44541,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 10,
+            "teamName": "Pop Rockin' Beats",
+            "owner": "Randell Crawford",
+            "score": 155.58,
+            "weeklyScores": [
+              155.58
+            ]
+          },
+          "away": {
+            "teamId": 1,
+            "teamName": "Kraft Mc-njigba Chase",
+            "owner": "Bill Solecki",
+            "score": 122.54,
+            "weeklyScores": [
+              122.54
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -45663,14 +45866,14 @@
   "Joe Jaramillo": {
     "Daniel Keating": {
       "wins": 6,
-      "losses": 12,
+      "losses": 13,
       "ties": 0,
-      "winPercentage": 0.3333333333333333,
-      "totalGames": 18,
-      "pointsFor": 2043.2000000000003,
-      "pointsAgainst": 2384.5600000000004,
-      "avgPointsFor": 102.16000000000001,
-      "avgPointsAgainst": 119.228,
+      "winPercentage": 0.3157894736842105,
+      "totalGames": 19,
+      "pointsFor": 2144.4,
+      "pointsAgainst": 2517.78,
+      "avgPointsFor": 102.11428571428571,
+      "avgPointsAgainst": 119.8942857142857,
       "highestScore": 135.62,
       "lowestScore": 66.4,
       "biggestWin": 25.560000000000002,
@@ -45678,7 +45881,7 @@
       "longestWinStreak": 2,
       "currentStreak": {
         "type": "LOSS",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -46208,6 +46411,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 9,
+            "teamName": "Why Was I on the 415 Shuttle?",
+            "owner": "Daniel Keating",
+            "score": 133.22,
+            "weeklyScores": [
+              133.22
+            ]
+          },
+          "away": {
+            "teamId": 4,
+            "teamName": "Fran Tarkenton",
+            "owner": "Joe Jaramillo",
+            "score": 101.2,
+            "weeklyScores": [
+              101.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -55882,21 +56114,21 @@
     },
     "Ben Bingert": {
       "wins": 1,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
-      "winPercentage": 1.0,
-      "totalGames": 1,
-      "pointsFor": 175.76,
-      "pointsAgainst": 172.1,
-      "avgPointsFor": 175.76,
-      "avgPointsAgainst": 172.1,
+      "winPercentage": 0.5,
+      "totalGames": 2,
+      "pointsFor": 328.7,
+      "pointsAgainst": 382.46000000000004,
+      "avgPointsFor": 164.35,
+      "avgPointsAgainst": 191.23000000000002,
       "highestScore": 175.76,
-      "lowestScore": 175.76,
+      "lowestScore": 152.94,
       "biggestWin": 3.6599999999999966,
       "closestWin": 3.6599999999999966,
       "longestWinStreak": 1,
       "currentStreak": {
-        "type": "WIN",
+        "type": "LOSS",
         "length": 1
       },
       "matchups": [
@@ -55925,6 +56157,35 @@
             "score": 175.76,
             "weeklyScores": [
               175.76
+            ]
+          },
+          "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 3,
+            "teamName": "FC Baseball",
+            "owner": "Bethany Bingert",
+            "score": 152.94,
+            "weeklyScores": [
+              152.94
+            ]
+          },
+          "away": {
+            "teamId": 5,
+            "teamName": "LOOK AT THIS GRAPH",
+            "owner": "Ben Bingert",
+            "score": 210.36,
+            "weeklyScores": [
+              210.36
             ]
           },
           "winner": "AWAY"
@@ -56349,22 +56610,22 @@
       ]
     },
     "Mike Kovacs": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "ties": 0,
-      "winPercentage": 0.0,
-      "totalGames": 1,
-      "pointsFor": 139.72,
-      "pointsAgainst": 157.84,
-      "avgPointsFor": 139.72,
-      "avgPointsAgainst": 157.84,
-      "highestScore": 139.72,
+      "winPercentage": 0.5,
+      "totalGames": 2,
+      "pointsFor": 298.06,
+      "pointsAgainst": 297.74,
+      "avgPointsFor": 149.03,
+      "avgPointsAgainst": 148.87,
+      "highestScore": 158.34,
       "lowestScore": 139.72,
-      "biggestWin": 0,
-      "closestWin": 0,
-      "longestWinStreak": 0,
+      "biggestWin": 18.439999999999998,
+      "closestWin": 18.439999999999998,
+      "longestWinStreak": 1,
       "currentStreak": {
-        "type": "LOSS",
+        "type": "WIN",
         "length": 1
       },
       "matchups": [
@@ -56393,6 +56654,35 @@
             "score": 139.72,
             "weeklyScores": [
               139.72
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 12,
+          "weeks": [
+            12
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 12,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 8,
+            "teamName": "Lights, Camera, NO Jackson",
+            "owner": "Nikkole Cummins",
+            "score": 158.34,
+            "weeklyScores": [
+              158.34
+            ]
+          },
+          "away": {
+            "teamId": 2,
+            "teamName": "Waddle and Come Chase Maye",
+            "owner": "Mike Kovacs",
+            "score": 139.9,
+            "weeklyScores": [
+              139.9
             ]
           },
           "winner": "HOME"
