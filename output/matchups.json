@@ -32377,5 +32377,180 @@
       12
     ],
     "isTwoWeek": false
+  },
+  {
+    "id": "2026_13_10_9",
+    "year": 2026,
+    "week": 13,
+    "matchupPeriodId": 13,
+    "isPlayoff": false,
+    "playoffType": "NONE",
+    "home": {
+      "teamId": 10,
+      "teamName": "Pop Rockin' Beats",
+      "teamAbbrev": "BUCK",
+      "owner": "Randell Crawford",
+      "score": 135.92,
+      "weeklyScores": [
+        135.92
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 9,
+      "teamName": "Why Was I on the 415 Shuttle?",
+      "teamAbbrev": "TB12",
+      "owner": "Daniel Keating",
+      "score": 122.48,
+      "weeklyScores": [
+        122.48
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      13
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_13_4_6",
+    "year": 2026,
+    "week": 13,
+    "matchupPeriodId": 13,
+    "isPlayoff": false,
+    "playoffType": "NONE",
+    "home": {
+      "teamId": 4,
+      "teamName": "Fran Tarkenton",
+      "teamAbbrev": "RKO",
+      "owner": "Joe Jaramillo",
+      "score": 149.88,
+      "weeklyScores": [
+        149.88
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 6,
+      "teamName": "We Tried Our Best",
+      "teamAbbrev": "WTOB",
+      "owner": "Pete Solecki",
+      "score": 120.24,
+      "weeklyScores": [
+        120.24
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      13
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_13_1_8",
+    "year": 2026,
+    "week": 13,
+    "matchupPeriodId": 13,
+    "isPlayoff": false,
+    "playoffType": "NONE",
+    "home": {
+      "teamId": 1,
+      "teamName": "Kraft Mc-njigba Chase",
+      "teamAbbrev": "KRFT",
+      "owner": "Bill Solecki",
+      "score": 167.84,
+      "weeklyScores": [
+        167.84
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 8,
+      "teamName": "Lights, Camera, NO Jackson",
+      "teamAbbrev": "LCJ",
+      "owner": "Nikkole Cummins",
+      "score": 99.7,
+      "weeklyScores": [
+        99.7
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      13
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_13_7_3",
+    "year": 2026,
+    "week": 13,
+    "matchupPeriodId": 13,
+    "isPlayoff": false,
+    "playoffType": "NONE",
+    "home": {
+      "teamId": 7,
+      "teamName": "Titty Sprinkles",
+      "teamAbbrev": "CUM",
+      "owner": "Carl Cummins",
+      "score": 122.6,
+      "weeklyScores": [
+        122.6
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 3,
+      "teamName": "FC Baseball",
+      "teamAbbrev": "FCB",
+      "owner": "Bethany Bingert",
+      "score": 153.52,
+      "weeklyScores": [
+        153.52
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "AWAY",
+    "weeks": [
+      13
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_13_2_5",
+    "year": 2026,
+    "week": 13,
+    "matchupPeriodId": 13,
+    "isPlayoff": false,
+    "playoffType": "NONE",
+    "home": {
+      "teamId": 2,
+      "teamName": "Waddle and Come Chase Maye",
+      "teamAbbrev": "RIP",
+      "owner": "Mike Kovacs",
+      "score": 134.6,
+      "weeklyScores": [
+        134.6
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 5,
+      "teamName": "LOOK AT THIS GRAPH",
+      "teamAbbrev": "GRPH",
+      "owner": "Ben Bingert",
+      "score": 160.18,
+      "weeklyScores": [
+        160.18
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "AWAY",
+    "weeks": [
+      13
+    ],
+    "isTwoWeek": false
   }
 ]

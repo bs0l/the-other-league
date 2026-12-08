@@ -1148,7 +1148,7 @@
           "count": 2
         },
         {
-          "player": "Geno Smith",
+          "player": "Chargers D/ST",
           "count": 2
         }
       ],
@@ -4348,6 +4348,15 @@
             ]
           },
           {
+            "player": "Jalen Coker",
+            "teamCount": 3,
+            "teams": [
+              "Daniel Keating",
+              "Carl Cummins",
+              "Joe Jaramillo"
+            ]
+          },
+          {
             "player": "Deshaun Watson",
             "teamCount": 3,
             "teams": [
@@ -4363,6 +4372,15 @@
               "Mike Kovacs",
               "Bill Solecki",
               "Nikkole Cummins"
+            ]
+          },
+          {
+            "player": "Michael Penix Jr.",
+            "teamCount": 3,
+            "teams": [
+              "Mike Kovacs",
+              "Pete Solecki",
+              "Bethany Bingert"
             ]
           },
           {
@@ -4392,19 +4410,19 @@
             ]
           },
           {
-            "player": "Jalen Coker",
-            "teamCount": 2,
-            "teams": [
-              "Daniel Keating",
-              "Carl Cummins"
-            ]
-          },
-          {
             "player": "Michael Mayer",
             "teamCount": 2,
             "teams": [
               "Joe Jaramillo",
               "Pete Solecki"
+            ]
+          },
+          {
+            "player": "Malachi Fields",
+            "teamCount": 2,
+            "teams": [
+              "Daniel Keating",
+              "Bethany Bingert"
             ]
           },
           {
@@ -4456,11 +4474,19 @@
             ]
           },
           {
-            "player": "Michael Penix Jr.",
+            "player": "Packers D/ST",
             "teamCount": 2,
             "teams": [
-              "Mike Kovacs",
-              "Pete Solecki"
+              "Bill Solecki",
+              "Daniel Keating"
+            ]
+          },
+          {
+            "player": "Emanuel Wilson",
+            "teamCount": 2,
+            "teams": [
+              "Daniel Keating",
+              "Mike Kovacs"
             ]
           },
           {
@@ -4560,6 +4586,14 @@
             ]
           },
           {
+            "player": "Tyler Allgeier",
+            "teamCount": 2,
+            "teams": [
+              "Bill Solecki",
+              "Joe Jaramillo"
+            ]
+          },
+          {
             "player": "Texans D/ST",
             "teamCount": 2,
             "teams": [
@@ -4576,11 +4610,27 @@
             ]
           },
           {
+            "player": "Shedeur Sanders",
+            "teamCount": 2,
+            "teams": [
+              "Randell Crawford",
+              "Mike Kovacs"
+            ]
+          },
+          {
             "player": "Emmett Johnson",
             "teamCount": 2,
             "teams": [
               "Mike Kovacs",
               "Daniel Keating"
+            ]
+          },
+          {
+            "player": "Devin Singletary",
+            "teamCount": 2,
+            "teams": [
+              "Daniel Keating",
+              "Bethany Bingert"
             ]
           },
           {
@@ -4600,7 +4650,23 @@
             ]
           },
           {
-            "player": "Joe Milton",
+            "player": "Drew Stevens",
+            "teamCount": 2,
+            "teams": [
+              "Pete Solecki",
+              "Bethany Bingert"
+            ]
+          },
+          {
+            "player": "Jordyn Tyson",
+            "teamCount": 2,
+            "teams": [
+              "Carl Cummins",
+              "Daniel Keating"
+            ]
+          },
+          {
+            "player": "Joe Milton III",
             "teamCount": 2,
             "teams": [
               "Bill Solecki",
@@ -4619,11 +4685,12 @@
         "teamTally": {
           "Nikkole Cummins": 6,
           "Carl Cummins": 4,
+          "Joe Jaramillo": 6,
           "Pete Solecki": 3,
-          "Joe Jaramillo": 4,
+          "Bethany Bingert": 4,
           "Bill Solecki": 6,
-          "Daniel Keating": 7,
-          "Mike Kovacs": 4,
+          "Daniel Keating": 9,
+          "Mike Kovacs": 6,
           "Ben Bingert": 4,
           "Randell Crawford": 2
         },
@@ -4632,16 +4699,17 @@
     },
     "allTimeTeamTally": {
       "Carl Cummins": 57,
-      "Daniel Keating": 79,
+      "Daniel Keating": 81,
       "Ray Engleking": 34,
       "Bill Solecki": 79,
-      "Mike Kovacs": 58,
+      "Mike Kovacs": 60,
       "Pete Solecki": 35,
       "Sal DeRose": 30,
-      "Joe Jaramillo": 51,
+      "Joe Jaramillo": 53,
       "Randell Crawford": 19,
       "Ben Bingert": 30,
-      "Nikkole Cummins": 6
+      "Nikkole Cummins": 6,
+      "Bethany Bingert": 4
     },
     "allTimeSameWeekAddsFlagged": 10
   },
@@ -5795,7 +5863,7 @@
             "count": 2
           },
           {
-            "player": "Geno Smith",
+            "player": "Chargers D/ST",
             "count": 2
           }
         ],
@@ -8378,6 +8446,15 @@
               ]
             },
             {
+              "player": "Jalen Coker",
+              "teamCount": 3,
+              "teams": [
+                "Daniel Keating",
+                "Carl Cummins",
+                "Joe Jaramillo"
+              ]
+            },
+            {
               "player": "Deshaun Watson",
               "teamCount": 3,
               "teams": [
@@ -8393,6 +8470,15 @@
                 "Mike Kovacs",
                 "Bill Solecki",
                 "Nikkole Cummins"
+              ]
+            },
+            {
+              "player": "Michael Penix Jr.",
+              "teamCount": 3,
+              "teams": [
+                "Mike Kovacs",
+                "Pete Solecki",
+                "Bethany Bingert"
               ]
             },
             {
@@ -8422,19 +8508,19 @@
               ]
             },
             {
-              "player": "Jalen Coker",
-              "teamCount": 2,
-              "teams": [
-                "Daniel Keating",
-                "Carl Cummins"
-              ]
-            },
-            {
               "player": "Michael Mayer",
               "teamCount": 2,
               "teams": [
                 "Joe Jaramillo",
                 "Pete Solecki"
+              ]
+            },
+            {
+              "player": "Malachi Fields",
+              "teamCount": 2,
+              "teams": [
+                "Daniel Keating",
+                "Bethany Bingert"
               ]
             },
             {
@@ -8486,11 +8572,19 @@
               ]
             },
             {
-              "player": "Michael Penix Jr.",
+              "player": "Packers D/ST",
               "teamCount": 2,
               "teams": [
-                "Mike Kovacs",
-                "Pete Solecki"
+                "Bill Solecki",
+                "Daniel Keating"
+              ]
+            },
+            {
+              "player": "Emanuel Wilson",
+              "teamCount": 2,
+              "teams": [
+                "Daniel Keating",
+                "Mike Kovacs"
               ]
             },
             {
@@ -8590,6 +8684,14 @@
               ]
             },
             {
+              "player": "Tyler Allgeier",
+              "teamCount": 2,
+              "teams": [
+                "Bill Solecki",
+                "Joe Jaramillo"
+              ]
+            },
+            {
               "player": "Texans D/ST",
               "teamCount": 2,
               "teams": [
@@ -8606,11 +8708,27 @@
               ]
             },
             {
+              "player": "Shedeur Sanders",
+              "teamCount": 2,
+              "teams": [
+                "Randell Crawford",
+                "Mike Kovacs"
+              ]
+            },
+            {
               "player": "Emmett Johnson",
               "teamCount": 2,
               "teams": [
                 "Mike Kovacs",
                 "Daniel Keating"
+              ]
+            },
+            {
+              "player": "Devin Singletary",
+              "teamCount": 2,
+              "teams": [
+                "Daniel Keating",
+                "Bethany Bingert"
               ]
             },
             {
@@ -8630,7 +8748,23 @@
               ]
             },
             {
-              "player": "Joe Milton",
+              "player": "Drew Stevens",
+              "teamCount": 2,
+              "teams": [
+                "Pete Solecki",
+                "Bethany Bingert"
+              ]
+            },
+            {
+              "player": "Jordyn Tyson",
+              "teamCount": 2,
+              "teams": [
+                "Carl Cummins",
+                "Daniel Keating"
+              ]
+            },
+            {
+              "player": "Joe Milton III",
               "teamCount": 2,
               "teams": [
                 "Bill Solecki",
@@ -8649,11 +8783,12 @@
           "teamTally": {
             "Nikkole Cummins": 6,
             "Carl Cummins": 4,
+            "Joe Jaramillo": 6,
             "Pete Solecki": 3,
-            "Joe Jaramillo": 4,
+            "Bethany Bingert": 4,
             "Bill Solecki": 6,
-            "Daniel Keating": 7,
-            "Mike Kovacs": 4,
+            "Daniel Keating": 9,
+            "Mike Kovacs": 6,
             "Ben Bingert": 4,
             "Randell Crawford": 2
           },
@@ -8662,16 +8797,17 @@
       },
       "allTimeTeamTally": {
         "Carl Cummins": 50,
-        "Daniel Keating": 57,
+        "Daniel Keating": 59,
         "Ray Engleking": 27,
         "Bill Solecki": 57,
-        "Mike Kovacs": 38,
+        "Mike Kovacs": 40,
         "Pete Solecki": 29,
         "Sal DeRose": 22,
-        "Joe Jaramillo": 42,
+        "Joe Jaramillo": 44,
         "Randell Crawford": 17,
         "Ben Bingert": 28,
-        "Nikkole Cummins": 6
+        "Nikkole Cummins": 6,
+        "Bethany Bingert": 4
       },
       "allTimeSameWeekAddsFlagged": 9
     }
