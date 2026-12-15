@@ -1218,8 +1218,8 @@
           "count": 2
         },
         {
-          "player": "Chris Godwin Jr.",
-          "count": 1
+          "player": "Evan McPherson",
+          "count": 2
         }
       ],
       "Nikkole Cummins": [
@@ -4384,6 +4384,15 @@
             ]
           },
           {
+            "player": "Emanuel Wilson",
+            "teamCount": 3,
+            "teams": [
+              "Daniel Keating",
+              "Mike Kovacs",
+              "Ben Bingert"
+            ]
+          },
+          {
             "player": "Omar Cooper Jr.",
             "teamCount": 3,
             "teams": [
@@ -4479,14 +4488,6 @@
             "teams": [
               "Bill Solecki",
               "Daniel Keating"
-            ]
-          },
-          {
-            "player": "Emanuel Wilson",
-            "teamCount": 2,
-            "teams": [
-              "Daniel Keating",
-              "Mike Kovacs"
             ]
           },
           {
@@ -4642,6 +4643,14 @@
             ]
           },
           {
+            "player": "Fernando Mendoza",
+            "teamCount": 2,
+            "teams": [
+              "Mike Kovacs",
+              "Bill Solecki"
+            ]
+          },
+          {
             "player": "Dylan Sampson",
             "teamCount": 2,
             "teams": [
@@ -4688,10 +4697,10 @@
           "Joe Jaramillo": 6,
           "Pete Solecki": 3,
           "Bethany Bingert": 4,
-          "Bill Solecki": 6,
+          "Bill Solecki": 7,
           "Daniel Keating": 9,
           "Mike Kovacs": 6,
-          "Ben Bingert": 4,
+          "Ben Bingert": 5,
           "Randell Crawford": 2
         },
         "sameWeekAddsFlagged": 3
@@ -4701,13 +4710,13 @@
       "Carl Cummins": 57,
       "Daniel Keating": 81,
       "Ray Engleking": 34,
-      "Bill Solecki": 79,
+      "Bill Solecki": 80,
       "Mike Kovacs": 60,
       "Pete Solecki": 35,
       "Sal DeRose": 30,
       "Joe Jaramillo": 53,
       "Randell Crawford": 19,
-      "Ben Bingert": 30,
+      "Ben Bingert": 31,
       "Nikkole Cummins": 6,
       "Bethany Bingert": 4
     },

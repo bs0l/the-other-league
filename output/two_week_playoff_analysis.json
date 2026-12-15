@@ -1,16 +1,16 @@
 {
   "summary": {
     "all": {
-      "matchups": 118,
+      "matchups": 123,
       "week1Ties": 0,
-      "decidedAfterWeek1": 118,
+      "decidedAfterWeek1": 123,
       "comebacks": 28,
-      "held": 90,
+      "held": 95,
       "tiedOverall": 0,
-      "comebackRate": 0.23728813559322035,
-      "avgWeek1Lead": 29.154237288135587,
+      "comebackRate": 0.22764227642276422,
+      "avgWeek1Lead": 28.805691056910565,
       "avgLeadOvercome": 15.342857142857145,
-      "avgLeadHeld": 33.45111111111111,
+      "avgLeadHeld": 32.77368421052632,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -24,16 +24,16 @@
       }
     },
     "winnersBracket": {
-      "matchups": 36,
+      "matchups": 38,
       "week1Ties": 0,
-      "decidedAfterWeek1": 36,
+      "decidedAfterWeek1": 38,
       "comebacks": 12,
-      "held": 24,
+      "held": 26,
       "tiedOverall": 0,
-      "comebackRate": 0.3333333333333333,
-      "avgWeek1Lead": 30.028333333333325,
+      "comebackRate": 0.3157894736842105,
+      "avgWeek1Lead": 29.78368421052631,
       "avgLeadOvercome": 14.008333333333335,
-      "avgLeadHeld": 38.038333333333334,
+      "avgLeadHeld": 37.06461538461539,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -47,16 +47,16 @@
       }
     },
     "otherBrackets": {
-      "matchups": 82,
+      "matchups": 85,
       "week1Ties": 0,
-      "decidedAfterWeek1": 82,
+      "decidedAfterWeek1": 85,
       "comebacks": 16,
-      "held": 66,
+      "held": 69,
       "tiedOverall": 0,
-      "comebackRate": 0.1951219512195122,
-      "avgWeek1Lead": 28.770487804878062,
+      "comebackRate": 0.18823529411764706,
+      "avgWeek1Lead": 28.36847058823531,
       "avgLeadOvercome": 16.343750000000004,
-      "avgLeadHeld": 31.783030303030316,
+      "avgLeadHeld": 31.156811594202914,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -165,6 +165,14 @@
       "week1Ties": 0,
       "comebacks": 3,
       "held": 7,
+      "tiedOverall": 0
+    },
+    {
+      "year": 2026,
+      "matchups": 5,
+      "week1Ties": 0,
+      "comebacks": 0,
+      "held": 5,
       "tiedOverall": 0
     }
   ],
@@ -4180,6 +4188,176 @@
       "week2Swing": 35.48,
       "finalMargin": 29.5,
       "outcome": "COMEBACK"
+    },
+    {
+      "year": 2026,
+      "matchupPeriodId": 14,
+      "weeks": [
+        14,
+        15
+      ],
+      "round": 1,
+      "bracket": "LOSERS_CONSOLATION_LADDER",
+      "isWinnersBracket": false,
+      "isChampionship": false,
+      "home": {
+        "owner": "Randell Crawford",
+        "teamName": "Pop Rockin' Beats",
+        "teamId": 10,
+        "week1": 125.7,
+        "week2": 0.0,
+        "total": 125.7
+      },
+      "away": {
+        "owner": "Nikkole Cummins",
+        "teamName": "Lights, Camera, NO Jackson",
+        "teamId": 8,
+        "week1": 114.38,
+        "week2": 0.0,
+        "total": 114.38
+      },
+      "week1Leader": "home",
+      "winner": "home",
+      "week1Lead": 11.32,
+      "week2Swing": 0.0,
+      "finalMargin": 11.32,
+      "outcome": "HELD"
+    },
+    {
+      "year": 2026,
+      "matchupPeriodId": 14,
+      "weeks": [
+        14,
+        15
+      ],
+      "round": 1,
+      "bracket": "WINNERS_BRACKET",
+      "isWinnersBracket": true,
+      "isChampionship": true,
+      "home": {
+        "owner": "Bill Solecki",
+        "teamName": "Kraft Mc-njigba Chase",
+        "teamId": 1,
+        "week1": 176.74,
+        "week2": 0.0,
+        "total": 176.74
+      },
+      "away": {
+        "owner": "Mike Kovacs",
+        "teamName": "Waddle and Come Chase Maye",
+        "teamId": 2,
+        "week1": 151.08,
+        "week2": 0.0,
+        "total": 151.08
+      },
+      "week1Leader": "home",
+      "winner": "home",
+      "week1Lead": 25.66,
+      "week2Swing": 0.0,
+      "finalMargin": 25.66,
+      "outcome": "HELD"
+    },
+    {
+      "year": 2026,
+      "matchupPeriodId": 14,
+      "weeks": [
+        14,
+        15
+      ],
+      "round": 1,
+      "bracket": "LOSERS_CONSOLATION_LADDER",
+      "isWinnersBracket": false,
+      "isChampionship": false,
+      "home": {
+        "owner": "Bethany Bingert",
+        "teamName": "FC Baseball",
+        "teamId": 3,
+        "week1": 141.64,
+        "week2": 0.0,
+        "total": 141.64
+      },
+      "away": {
+        "owner": "Daniel Keating",
+        "teamName": "Why Was I on the 415 Shuttle?",
+        "teamId": 9,
+        "week1": 106.36,
+        "week2": 0.0,
+        "total": 106.36
+      },
+      "week1Leader": "home",
+      "winner": "home",
+      "week1Lead": 35.28,
+      "week2Swing": 0.0,
+      "finalMargin": 35.28,
+      "outcome": "HELD"
+    },
+    {
+      "year": 2026,
+      "matchupPeriodId": 14,
+      "weeks": [
+        14,
+        15
+      ],
+      "round": 1,
+      "bracket": "WINNERS_BRACKET",
+      "isWinnersBracket": true,
+      "isChampionship": true,
+      "home": {
+        "owner": "Ben Bingert",
+        "teamName": "LOOK AT THIS GRAPH",
+        "teamId": 5,
+        "week1": 153.56,
+        "week2": 0.0,
+        "total": 153.56
+      },
+      "away": {
+        "owner": "Carl Cummins",
+        "teamName": "Titty Sprinkles",
+        "teamId": 7,
+        "week1": 178.66,
+        "week2": 0.0,
+        "total": 178.66
+      },
+      "week1Leader": "away",
+      "winner": "away",
+      "week1Lead": 25.1,
+      "week2Swing": 0.0,
+      "finalMargin": 25.1,
+      "outcome": "HELD"
+    },
+    {
+      "year": 2026,
+      "matchupPeriodId": 14,
+      "weeks": [
+        14,
+        15
+      ],
+      "round": 1,
+      "bracket": "LOSERS_CONSOLATION_LADDER",
+      "isWinnersBracket": false,
+      "isChampionship": false,
+      "home": {
+        "owner": "Pete Solecki",
+        "teamName": "We Tried Our Best",
+        "teamId": 6,
+        "week1": 165.8,
+        "week2": 0.0,
+        "total": 165.8
+      },
+      "away": {
+        "owner": "Joe Jaramillo",
+        "teamName": "Fran Tarkenton",
+        "teamId": 4,
+        "week1": 160.26,
+        "week2": 0.0,
+        "total": 160.26
+      },
+      "week1Leader": "home",
+      "winner": "home",
+      "week1Lead": 5.54,
+      "week2Swing": 0.0,
+      "finalMargin": 5.54,
+      "outcome": "HELD"
     }
   ],
   "meta": {
@@ -4195,7 +4373,8 @@
       2022,
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "oneWeekPlayoffYears": []
   }

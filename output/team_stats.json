@@ -16,9 +16,9 @@
     "abbrev": "TB12",
     "allTeamNames": [
       "Why Was I On The 415 Shuttle",
+      "Why Was I on the 415 Shuttle?",
       "Denver Bronkers",
-      "Bradys and Edelman",
-      "Why Was I on the 415 Shuttle?"
+      "Bradys and Edelman"
     ],
     "playoffYears": [
       2019,
@@ -28,12 +28,12 @@
       2014
     ],
     "seasonsPlayed": 13,
-    "totalGames": 187,
+    "totalGames": 188,
     "regularSeason": {
       "wins": 87,
-      "losses": 90,
+      "losses": 91,
       "ties": 0,
-      "winPercentage": 0.492
+      "winPercentage": 0.489
     },
     "playoffs": {
       "wins": 4,
@@ -43,9 +43,9 @@
     },
     "overall": {
       "wins": 91,
-      "losses": 96,
+      "losses": 97,
       "ties": 0,
-      "winPercentage": 0.487
+      "winPercentage": 0.484
     },
     "playoffAppearances": 5,
     "championships": 0,
@@ -53,13 +53,13 @@
     "championshipYears": [],
     "mostMovesSeason": 51,
     "mostMovesSeasonYear": 2025,
-    "weeksPlayed": 211,
-    "totalPointsFor": 24028.120000000003,
-    "totalPointsAgainst": 23962.10000000002,
-    "avgPointsFor": 113.877345971564,
-    "avgPointsAgainst": 113.56445497630341,
+    "weeksPlayed": 213,
+    "totalPointsFor": 24134.480000000003,
+    "totalPointsAgainst": 24103.74000000002,
+    "avgPointsFor": 113.3074178403756,
+    "avgPointsAgainst": 113.16309859154939,
     "highestScore": 218.9,
-    "lowestScore": 43.68,
+    "lowestScore": 0.0,
     "totalTrades": 1,
     "biggestWin": 118.26000000000002,
     "closestWin": 0.12000000000000455,
@@ -69,7 +69,7 @@
     "longestLossStreak": 8,
     "currentStreak": {
       "type": "LOSS",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2014": {
@@ -242,13 +242,13 @@
       },
       "2026": {
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "winPercentage": 0.538,
-        "pointsFor": 1819.3799999999999,
-        "pointsAgainst": 1848.7000000000003,
-        "avgPointsFor": 139.95230769230767,
-        "madePlayoffs": false,
+        "winPercentage": 0.5,
+        "pointsFor": 1925.7399999999998,
+        "pointsAgainst": 1990.3400000000001,
+        "avgPointsFor": 128.38266666666667,
+        "madePlayoffs": true,
         "regularSeasonWins": 7,
         "regularSeasonLosses": 6,
         "regularSeasonGames": 13,
@@ -302,15 +302,15 @@
     "abbrev": "RIP",
     "allTeamNames": [
       "Guess Whos Back Shindig's Back",
-      "Chasing the Repeat",
       "Lucky Kamario",
-      "Waddle and Come Chase Maye",
-      "My Ba ss Hurts",
-      "Takin the Browns to Super Bowl",
       "ughhhhhhhhhhhhh hhhhhhhhhhhhhhh",
-      "To See or Not Kelce",
+      "Waddle and Come Chase Maye",
+      "Frankly, Ameer, IDontGiveaDamn",
       "Fresh Prince of Helaire",
-      "Frankly, Ameer, IDontGiveaDamn"
+      "To See or Not Kelce",
+      "My Ba ss Hurts",
+      "Chasing the Repeat",
+      "Takin the Browns to Super Bowl"
     ],
     "playoffYears": [
       2016,
@@ -322,12 +322,12 @@
       2014
     ],
     "seasonsPlayed": 13,
-    "totalGames": 187,
+    "totalGames": 188,
     "regularSeason": {
       "wins": 92,
-      "losses": 81,
+      "losses": 82,
       "ties": 0,
-      "winPercentage": 0.532
+      "winPercentage": 0.529
     },
     "playoffs": {
       "wins": 8,
@@ -337,9 +337,9 @@
     },
     "overall": {
       "wins": 100,
-      "losses": 87,
+      "losses": 88,
       "ties": 0,
-      "winPercentage": 0.535
+      "winPercentage": 0.532
     },
     "playoffAppearances": 7,
     "championships": 3,
@@ -351,13 +351,13 @@
     ],
     "mostMovesSeason": 41,
     "mostMovesSeasonYear": 2018,
-    "weeksPlayed": 211,
-    "totalPointsFor": 25356.52,
-    "totalPointsAgainst": 24088.940000000013,
-    "avgPointsFor": 120.17308056872038,
-    "avgPointsAgainst": 114.16559241706167,
+    "weeksPlayed": 213,
+    "totalPointsFor": 25507.600000000002,
+    "totalPointsAgainst": 24265.680000000015,
+    "avgPointsFor": 119.75399061032864,
+    "avgPointsAgainst": 113.92338028169021,
     "highestScore": 243.5,
-    "lowestScore": 49.84,
+    "lowestScore": 0.0,
     "totalTrades": 0,
     "biggestWin": 99.67999999999999,
     "closestWin": 0.7400000000000091,
@@ -367,7 +367,7 @@
     "longestLossStreak": 7,
     "currentStreak": {
       "type": "LOSS",
-      "length": 2
+      "length": 3
     },
     "yearlyRecords": {
       "2014": {
@@ -540,13 +540,13 @@
       },
       "2026": {
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "winPercentage": 0.538,
-        "pointsFor": 1992.2600000000002,
-        "pointsAgainst": 1869.78,
-        "avgPointsFor": 153.25076923076924,
-        "madePlayoffs": false,
+        "winPercentage": 0.5,
+        "pointsFor": 2143.34,
+        "pointsAgainst": 2046.52,
+        "avgPointsFor": 142.88933333333335,
+        "madePlayoffs": true,
         "regularSeasonWins": 7,
         "regularSeasonLosses": 6,
         "regularSeasonGames": 13,
@@ -598,15 +598,15 @@
     "teamName": "Tommy F'n Cutlets",
     "abbrev": "TC",
     "allTeamNames": [
-      "DANIEL JONES IS LITERALLY TRASH",
-      "Sal's Infirmary",
-      "Adams, Cooper and Prescott",
-      "Qaaron Rodgers",
       "Tommy F'n Cutlets",
-      "SAM DARNOLD IS LITERALLY JESUS",
+      "\u00c2\u00af\\_(\u00e3\u0083\u0084)_/\u00c2\u00af \u00c2\u00af\\_(\u00e3\u0083\u0084)_/\u00c2\u00af",
       "Bill Solecki: Amazing",
-      "Drew Stanton Celebrations",
-      "\u00c2\u00af\\_(\u00e3\u0083\u0084)_/\u00c2\u00af \u00c2\u00af\\_(\u00e3\u0083\u0084)_/\u00c2\u00af"
+      "Adams, Cooper and Prescott",
+      "Sal's Infirmary",
+      "DANIEL JONES IS LITERALLY TRASH",
+      "SAM DARNOLD IS LITERALLY JESUS",
+      "Qaaron Rodgers",
+      "Drew Stanton Celebrations"
     ],
     "playoffYears": [
       2018,
@@ -977,19 +977,19 @@
     "teamName": "LOOK AT THIS GRAPH",
     "abbrev": "GRPH",
     "allTeamNames": [
+      "Kenny Kilts",
+      "Franky Fedoras",
+      "Joey Jorts",
+      "Barry Boxers",
+      "Franoc knthall",
       "Josh Allen's Blueberries",
+      "Willy 3rd Place",
+      "LOOK AT THIS GRAPH",
+      "Free Candy and Wins",
       "Harry Hats",
       "Bobby Boots",
-      "Barry Boxers",
-      "Franky Fedoras",
       "Dan Missed The Party",
-      "Dan sits when he pees",
-      "Kenny Kilts",
-      "LOOK AT THIS GRAPH",
-      "Willy 3rd Place",
-      "Joey Jorts",
-      "Free Candy and Wins",
-      "Franoc knthall"
+      "Dan sits when he pees"
     ],
     "playoffYears": [
       2016,
@@ -1000,12 +1000,12 @@
       2015
     ],
     "seasonsPlayed": 13,
-    "totalGames": 187,
+    "totalGames": 188,
     "regularSeason": {
       "wins": 96,
-      "losses": 79,
+      "losses": 80,
       "ties": 0,
-      "winPercentage": 0.549
+      "winPercentage": 0.545
     },
     "playoffs": {
       "wins": 7,
@@ -1015,9 +1015,9 @@
     },
     "overall": {
       "wins": 103,
-      "losses": 84,
+      "losses": 85,
       "ties": 0,
-      "winPercentage": 0.551
+      "winPercentage": 0.548
     },
     "playoffAppearances": 6,
     "championships": 1,
@@ -1027,13 +1027,13 @@
     ],
     "mostMovesSeason": 29,
     "mostMovesSeasonYear": 2014,
-    "weeksPlayed": 211,
-    "totalPointsFor": 24553.72,
-    "totalPointsAgainst": 23935.57999999999,
-    "avgPointsFor": 116.3683412322275,
-    "avgPointsAgainst": 113.43876777251181,
+    "weeksPlayed": 213,
+    "totalPointsFor": 24707.280000000002,
+    "totalPointsAgainst": 24114.23999999999,
+    "avgPointsFor": 115.99661971830987,
+    "avgPointsAgainst": 113.21239436619715,
     "highestScore": 213.28,
-    "lowestScore": 48.12,
+    "lowestScore": 0.0,
     "totalTrades": 6,
     "biggestWin": 150.20000000000002,
     "closestWin": 0.28000000000000114,
@@ -1042,8 +1042,8 @@
     "longestWinStreak": 7,
     "longestLossStreak": 14,
     "currentStreak": {
-      "type": "WIN",
-      "length": 7
+      "type": "LOSS",
+      "length": 1
     },
     "yearlyRecords": {
       "2014": {
@@ -1216,13 +1216,13 @@
       },
       "2026": {
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "winPercentage": 0.615,
-        "pointsFor": 2108.8799999999997,
-        "pointsAgainst": 1971.5200000000002,
-        "avgPointsFor": 162.22153846153844,
-        "madePlayoffs": false,
+        "winPercentage": 0.571,
+        "pointsFor": 2262.4399999999996,
+        "pointsAgainst": 2150.1800000000003,
+        "avgPointsFor": 150.8293333333333,
+        "madePlayoffs": true,
         "regularSeasonWins": 8,
         "regularSeasonLosses": 5,
         "regularSeasonGames": 13,
@@ -1233,8 +1233,8 @@
     "bestOpponentRecord": "12-7",
     "bestOpponentWinPct": 0.631578947368421,
     "worstOpponent": "Carl Cummins",
-    "worstOpponentRecord": "9-12",
-    "worstOpponentWinPct": 0.42857142857142855,
+    "worstOpponentRecord": "9-13",
+    "worstOpponentWinPct": 0.4090909090909091,
     "bestSeasonWinPct": 0.7692307692307693,
     "bestSeasonYear": 2021,
     "bestSeasonWins": 10,
@@ -1273,8 +1273,8 @@
     "abbrev": "WTOB",
     "allTeamNames": [
       "DJ Khalad",
-      "We Tried Our Best",
-      "This Sauce Is Boss"
+      "This Sauce Is Boss",
+      "We Tried Our Best"
     ],
     "playoffYears": [
       2025,
@@ -1282,12 +1282,12 @@
       2022
     ],
     "seasonsPlayed": 13,
-    "totalGames": 187,
+    "totalGames": 188,
     "regularSeason": {
-      "wins": 81,
+      "wins": 82,
       "losses": 100,
       "ties": 0,
-      "winPercentage": 0.448
+      "winPercentage": 0.451
     },
     "playoffs": {
       "wins": 4,
@@ -1296,10 +1296,10 @@
       "winPercentage": 0.667
     },
     "overall": {
-      "wins": 85,
+      "wins": 86,
       "losses": 102,
       "ties": 0,
-      "winPercentage": 0.455
+      "winPercentage": 0.457
     },
     "playoffAppearances": 3,
     "championships": 1,
@@ -1309,13 +1309,13 @@
     ],
     "mostMovesSeason": 17,
     "mostMovesSeasonYear": 2024,
-    "weeksPlayed": 211,
-    "totalPointsFor": 23210.339999999997,
-    "totalPointsAgainst": 24037.32000000001,
-    "avgPointsFor": 110.00161137440756,
-    "avgPointsAgainst": 113.92094786729862,
+    "weeksPlayed": 213,
+    "totalPointsFor": 23376.139999999996,
+    "totalPointsAgainst": 24197.58000000001,
+    "avgPointsFor": 109.74713615023472,
+    "avgPointsAgainst": 113.60366197183103,
     "highestScore": 176.02,
-    "lowestScore": 46.72,
+    "lowestScore": 0.0,
     "totalTrades": 1,
     "biggestWin": 110.34,
     "closestWin": 0.6200000000000045,
@@ -1324,8 +1324,8 @@
     "longestWinStreak": 6,
     "longestLossStreak": 8,
     "currentStreak": {
-      "type": "LOSS",
-      "length": 7
+      "type": "WIN",
+      "length": 1
     },
     "yearlyRecords": {
       "2014": {
@@ -1497,23 +1497,23 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 4,
+        "wins": 5,
         "losses": 9,
         "ties": 0,
-        "winPercentage": 0.308,
-        "pointsFor": 1811.2000000000003,
-        "pointsAgainst": 2002.7800000000002,
-        "avgPointsFor": 139.32307692307694,
-        "madePlayoffs": false,
+        "winPercentage": 0.357,
+        "pointsFor": 1977.0000000000002,
+        "pointsAgainst": 2163.04,
+        "avgPointsFor": 131.8,
+        "madePlayoffs": true,
         "regularSeasonWins": 4,
         "regularSeasonLosses": 9,
         "regularSeasonGames": 13,
         "seasonComplete": true
       }
     },
-    "bestOpponent": "Daniel Keating",
-    "bestOpponentRecord": "10-8",
-    "bestOpponentWinPct": 0.5555555555555556,
+    "bestOpponent": "Joe Jaramillo",
+    "bestOpponentRecord": "9-7",
+    "bestOpponentWinPct": 0.5625,
     "worstOpponent": "Bill Solecki",
     "worstOpponentRecord": "4-13",
     "worstOpponentWinPct": 0.23529411764705882,
@@ -1564,12 +1564,12 @@
       2015
     ],
     "seasonsPlayed": 13,
-    "totalGames": 187,
+    "totalGames": 188,
     "regularSeason": {
-      "wins": 85,
+      "wins": 86,
       "losses": 94,
       "ties": 0,
-      "winPercentage": 0.475
+      "winPercentage": 0.478
     },
     "playoffs": {
       "wins": 8,
@@ -1578,10 +1578,10 @@
       "winPercentage": 1.0
     },
     "overall": {
-      "wins": 93,
+      "wins": 94,
       "losses": 94,
       "ties": 0,
-      "winPercentage": 0.497
+      "winPercentage": 0.5
     },
     "playoffAppearances": 4,
     "championships": 4,
@@ -1594,13 +1594,13 @@
     ],
     "mostMovesSeason": 37,
     "mostMovesSeasonYear": 2021,
-    "weeksPlayed": 211,
-    "totalPointsFor": 24389.3,
-    "totalPointsAgainst": 24300.43999999999,
-    "avgPointsFor": 115.58909952606635,
-    "avgPointsAgainst": 115.16796208530802,
+    "weeksPlayed": 213,
+    "totalPointsFor": 24567.96,
+    "totalPointsAgainst": 24453.999999999993,
+    "avgPointsFor": 115.3425352112676,
+    "avgPointsAgainst": 114.80751173708917,
     "highestScore": 204.98,
-    "lowestScore": 57.0,
+    "lowestScore": 0.0,
     "totalTrades": 1,
     "biggestWin": 118.89999999999999,
     "closestWin": 0.30000000000001137,
@@ -1609,7 +1609,7 @@
     "longestWinStreak": 7,
     "longestLossStreak": 8,
     "currentStreak": {
-      "type": "LOSS",
+      "type": "WIN",
       "length": 1
     },
     "yearlyRecords": {
@@ -1782,14 +1782,14 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "winPercentage": 0.538,
-        "pointsFor": 2123.36,
-        "pointsAgainst": 2011.52,
-        "avgPointsFor": 163.3353846153846,
-        "madePlayoffs": false,
+        "winPercentage": 0.571,
+        "pointsFor": 2302.02,
+        "pointsAgainst": 2165.08,
+        "avgPointsFor": 153.468,
+        "madePlayoffs": true,
         "regularSeasonWins": 7,
         "regularSeasonLosses": 6,
         "regularSeasonGames": 13,
@@ -1943,16 +1943,16 @@
     "teamName": "Kraft Mc-njigba Chase",
     "abbrev": "KRFT",
     "allTeamNames": [
-      "Kraft Mc-njigba Chase",
+      "Boyz n da Hood",
       "Why Anyone On The 415 Shuttle?",
-      "John Cena",
-      "Business Expert Nathan Fielder",
       "#1 Best Weekly Meme Team",
+      "Kraft Mc-njigba Chase",
       "Turbo Team Termites",
       "RIP AC Shrader",
+      "John Cena",
       "Bucket, Mop; Macaroni, Pot",
-      "Get CTE or Die Tryin",
-      "Boyz n da Hood"
+      "Business Expert Nathan Fielder",
+      "Get CTE or Die Tryin"
     ],
     "playoffYears": [
       2016,
@@ -1962,12 +1962,12 @@
       2022
     ],
     "seasonsPlayed": 12,
-    "totalGames": 172,
+    "totalGames": 173,
     "regularSeason": {
-      "wins": 90,
+      "wins": 91,
       "losses": 72,
       "ties": 0,
-      "winPercentage": 0.556
+      "winPercentage": 0.558
     },
     "playoffs": {
       "wins": 5,
@@ -1976,10 +1976,10 @@
       "winPercentage": 0.5
     },
     "overall": {
-      "wins": 95,
+      "wins": 96,
       "losses": 77,
       "ties": 0,
-      "winPercentage": 0.552
+      "winPercentage": 0.555
     },
     "playoffAppearances": 5,
     "championships": 0,
@@ -1987,13 +1987,13 @@
     "championshipYears": [],
     "mostMovesSeason": 65,
     "mostMovesSeasonYear": 2020,
-    "weeksPlayed": 194,
-    "totalPointsFor": 23060.28000000001,
-    "totalPointsAgainst": 22404.979999999992,
-    "avgPointsFor": 118.86742268041242,
-    "avgPointsAgainst": 115.48958762886593,
+    "weeksPlayed": 196,
+    "totalPointsFor": 23237.02000000001,
+    "totalPointsAgainst": 22556.059999999994,
+    "avgPointsFor": 118.55622448979598,
+    "avgPointsAgainst": 115.08193877551017,
     "highestScore": 193.1,
-    "lowestScore": 48.58,
+    "lowestScore": 0.0,
     "totalTrades": 5,
     "biggestWin": 82.68,
     "closestWin": 0.10000000000000853,
@@ -2003,7 +2003,7 @@
     "longestLossStreak": 7,
     "currentStreak": {
       "type": "WIN",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2015": {
@@ -2161,14 +2161,14 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
         "ties": 0,
-        "winPercentage": 0.692,
-        "pointsFor": 1895.4399999999998,
-        "pointsAgainst": 1690.3,
-        "avgPointsFor": 145.8030769230769,
-        "madePlayoffs": false,
+        "winPercentage": 0.714,
+        "pointsFor": 2072.18,
+        "pointsAgainst": 1841.3799999999999,
+        "avgPointsFor": 138.14533333333333,
+        "madePlayoffs": true,
         "regularSeasonWins": 9,
         "regularSeasonLosses": 4,
         "regularSeasonGames": 13,
@@ -2218,9 +2218,9 @@
     "teamName": "Pop Rockin' Beats",
     "abbrev": "BUCK",
     "allTeamNames": [
-      "Down with the ( Covid) Sickness",
+      "Pop Rockin' Beats",
       "Alabama of Europe",
-      "Pop Rockin' Beats"
+      "Down with the ( Covid) Sickness"
     ],
     "playoffYears": [
       2016,
@@ -2229,12 +2229,12 @@
       2015
     ],
     "seasonsPlayed": 12,
-    "totalGames": 172,
+    "totalGames": 173,
     "regularSeason": {
-      "wins": 86,
+      "wins": 87,
       "losses": 78,
       "ties": 0,
-      "winPercentage": 0.524
+      "winPercentage": 0.527
     },
     "playoffs": {
       "wins": 4,
@@ -2243,10 +2243,10 @@
       "winPercentage": 0.5
     },
     "overall": {
-      "wins": 90,
+      "wins": 91,
       "losses": 82,
       "ties": 0,
-      "winPercentage": 0.523
+      "winPercentage": 0.526
     },
     "playoffAppearances": 4,
     "championships": 0,
@@ -2254,13 +2254,13 @@
     "championshipYears": [],
     "mostMovesSeason": 17,
     "mostMovesSeasonYear": 2020,
-    "weeksPlayed": 194,
-    "totalPointsFor": 21440.080000000005,
-    "totalPointsAgainst": 21842.22,
-    "avgPointsFor": 110.51587628865983,
-    "avgPointsAgainst": 112.58876288659795,
+    "weeksPlayed": 196,
+    "totalPointsFor": 21565.780000000006,
+    "totalPointsAgainst": 21956.600000000002,
+    "avgPointsFor": 110.0294897959184,
+    "avgPointsAgainst": 112.02346938775511,
     "highestScore": 219.08,
-    "lowestScore": 40.18,
+    "lowestScore": 0.0,
     "totalTrades": 0,
     "biggestWin": 106.78000000000002,
     "closestWin": 0.6400000000000148,
@@ -2270,7 +2270,7 @@
     "longestLossStreak": 6,
     "currentStreak": {
       "type": "WIN",
-      "length": 2
+      "length": 3
     },
     "yearlyRecords": {
       "2015": {
@@ -2428,14 +2428,14 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "winPercentage": 0.538,
-        "pointsFor": 1773.02,
-        "pointsAgainst": 1936.82,
-        "avgPointsFor": 136.38615384615383,
-        "madePlayoffs": false,
+        "winPercentage": 0.571,
+        "pointsFor": 1898.72,
+        "pointsAgainst": 2051.2,
+        "avgPointsFor": 126.58133333333333,
+        "madePlayoffs": true,
         "regularSeasonWins": 7,
         "regularSeasonLosses": 6,
         "regularSeasonGames": 13,
@@ -2486,15 +2486,15 @@
     "teamName": "Fran Tarkenton",
     "abbrev": "RKO",
     "allTeamNames": [
+      "Fran Tarkenton",
       "Brady Sits When he Pees",
-      "Chili's Eat Fresh",
-      "S e m i C h u b b",
-      "SAL is Literally Jesus",
       "Belt Sanders",
-      "For When the Bell Tolls",
-      "Tua Time",
       "RKO Out of Nowhere",
-      "Fran Tarkenton"
+      "Chili's Eat Fresh",
+      "SAL is Literally Jesus",
+      "Tua Time",
+      "For When the Bell Tolls",
+      "S e m i C h u b b"
     ],
     "playoffYears": [
       2018,
@@ -2504,12 +2504,12 @@
       2015
     ],
     "seasonsPlayed": 12,
-    "totalGames": 172,
+    "totalGames": 173,
     "regularSeason": {
       "wins": 83,
-      "losses": 79,
+      "losses": 80,
       "ties": 0,
-      "winPercentage": 0.512
+      "winPercentage": 0.509
     },
     "playoffs": {
       "wins": 3,
@@ -2519,9 +2519,9 @@
     },
     "overall": {
       "wins": 86,
-      "losses": 86,
+      "losses": 87,
       "ties": 0,
-      "winPercentage": 0.5
+      "winPercentage": 0.497
     },
     "playoffAppearances": 5,
     "championships": 1,
@@ -2531,13 +2531,13 @@
     ],
     "mostMovesSeason": 29,
     "mostMovesSeasonYear": 2022,
-    "weeksPlayed": 194,
-    "totalPointsFor": 22239.180000000008,
-    "totalPointsAgainst": 22112.04,
-    "avgPointsFor": 114.63494845360829,
-    "avgPointsAgainst": 113.97958762886599,
+    "weeksPlayed": 196,
+    "totalPointsFor": 22399.440000000006,
+    "totalPointsAgainst": 22277.84,
+    "avgPointsFor": 114.28285714285717,
+    "avgPointsAgainst": 113.66244897959184,
     "highestScore": 187.42,
-    "lowestScore": 53.06,
+    "lowestScore": 0.0,
     "totalTrades": 3,
     "biggestWin": 79.58,
     "closestWin": 1.2800000000000011,
@@ -2546,7 +2546,7 @@
     "longestWinStreak": 6,
     "longestLossStreak": 10,
     "currentStreak": {
-      "type": "WIN",
+      "type": "LOSS",
       "length": 1
     },
     "yearlyRecords": {
@@ -2706,13 +2706,13 @@
       },
       "2026": {
         "wins": 3,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "winPercentage": 0.231,
-        "pointsFor": 1704.0600000000004,
-        "pointsAgainst": 1905.1000000000001,
-        "avgPointsFor": 131.08153846153849,
-        "madePlayoffs": false,
+        "winPercentage": 0.214,
+        "pointsFor": 1864.3200000000004,
+        "pointsAgainst": 2070.9,
+        "avgPointsFor": 124.28800000000003,
+        "madePlayoffs": true,
         "regularSeasonWins": 3,
         "regularSeasonLosses": 10,
         "regularSeasonGames": 13,
@@ -2761,9 +2761,9 @@
     "teamName": "The Other Team",
     "abbrev": "OTHR",
     "allTeamNames": [
+      "Balls to the Rawls",
       "So Fresh So Kareem",
-      "The Other Team",
-      "Balls to the Rawls"
+      "The Other Team"
     ],
     "playoffYears": [
       2017,
@@ -3022,12 +3022,12 @@
     ],
     "playoffYears": [],
     "seasonsPlayed": 1,
-    "totalGames": 13,
+    "totalGames": 14,
     "regularSeason": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "winPercentage": 0.538
+      "winPercentage": 0.571
     },
     "playoffs": {
       "wins": 0,
@@ -3036,10 +3036,10 @@
       "winPercentage": 0
     },
     "overall": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "winPercentage": 0.538
+      "winPercentage": 0.571
     },
     "playoffAppearances": 0,
     "championships": 0,
@@ -3047,13 +3047,13 @@
     "championshipYears": [],
     "mostMovesSeason": 12,
     "mostMovesSeasonYear": 2026,
-    "weeksPlayed": 13,
-    "totalPointsFor": 1856.3,
-    "totalPointsAgainst": 1874.7400000000002,
-    "avgPointsFor": 142.7923076923077,
-    "avgPointsAgainst": 144.21076923076924,
+    "weeksPlayed": 15,
+    "totalPointsFor": 1997.94,
+    "totalPointsAgainst": 1981.1000000000001,
+    "avgPointsFor": 133.196,
+    "avgPointsAgainst": 132.07333333333335,
     "highestScore": 182.5,
-    "lowestScore": 102.8,
+    "lowestScore": 0.0,
     "totalTrades": 0,
     "biggestWin": 83.14,
     "closestWin": 0.6799999999999784,
@@ -3063,18 +3063,18 @@
     "longestLossStreak": 4,
     "currentStreak": {
       "type": "WIN",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2026": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "winPercentage": 0.538,
-        "pointsFor": 1856.3,
-        "pointsAgainst": 1874.7400000000002,
-        "avgPointsFor": 142.7923076923077,
-        "madePlayoffs": false,
+        "winPercentage": 0.571,
+        "pointsFor": 1997.94,
+        "pointsAgainst": 1981.1000000000001,
+        "avgPointsFor": 133.196,
+        "madePlayoffs": true,
         "regularSeasonWins": 7,
         "regularSeasonLosses": 6,
         "regularSeasonGames": 13,
@@ -3121,12 +3121,12 @@
     ],
     "playoffYears": [],
     "seasonsPlayed": 1,
-    "totalGames": 13,
+    "totalGames": 14,
     "regularSeason": {
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "winPercentage": 0.462
+      "winPercentage": 0.429
     },
     "playoffs": {
       "wins": 0,
@@ -3136,9 +3136,9 @@
     },
     "overall": {
       "wins": 6,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "winPercentage": 0.462
+      "winPercentage": 0.429
     },
     "playoffAppearances": 0,
     "championships": 0,
@@ -3146,13 +3146,13 @@
     "championshipYears": [],
     "mostMovesSeason": 27,
     "mostMovesSeasonYear": 2026,
-    "weeksPlayed": 13,
-    "totalPointsFor": 1829.88,
-    "totalPointsAgainst": 1802.52,
-    "avgPointsFor": 140.76000000000002,
-    "avgPointsAgainst": 138.6553846153846,
+    "weeksPlayed": 15,
+    "totalPointsFor": 1944.2600000000002,
+    "totalPointsAgainst": 1928.22,
+    "avgPointsFor": 129.61733333333333,
+    "avgPointsAgainst": 128.548,
     "highestScore": 195.4,
-    "lowestScore": 99.7,
+    "lowestScore": 0.0,
     "totalTrades": 0,
     "biggestWin": 56.2,
     "closestWin": 18.439999999999998,
@@ -3162,18 +3162,18 @@
     "longestLossStreak": 3,
     "currentStreak": {
       "type": "LOSS",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2026": {
         "wins": 6,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "winPercentage": 0.462,
-        "pointsFor": 1829.88,
-        "pointsAgainst": 1802.52,
-        "avgPointsFor": 140.76000000000002,
-        "madePlayoffs": false,
+        "winPercentage": 0.429,
+        "pointsFor": 1944.2600000000002,
+        "pointsAgainst": 1928.22,
+        "avgPointsFor": 129.61733333333333,
+        "madePlayoffs": true,
         "regularSeasonWins": 6,
         "regularSeasonLosses": 7,
         "regularSeasonGames": 13,
