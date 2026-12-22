@@ -5680,23 +5680,23 @@
       ]
     },
     "Bethany Bingert": {
-      "wins": 1,
-      "losses": 1,
+      "wins": 2,
+      "losses": 0,
       "ties": 0,
-      "winPercentage": 0.5,
+      "winPercentage": 1.0,
       "totalGames": 2,
-      "pointsFor": 253.36,
-      "pointsAgainst": 261.48,
-      "avgPointsFor": 84.45333333333333,
-      "avgPointsAgainst": 87.16000000000001,
-      "highestScore": 147.0,
-      "lowestScore": 0.0,
-      "biggestWin": 27.159999999999997,
+      "pointsFor": 413.34,
+      "pointsAgainst": 355.46000000000004,
+      "avgPointsFor": 137.78,
+      "avgPointsAgainst": 118.48666666666668,
+      "highestScore": 159.98,
+      "lowestScore": 106.36,
+      "biggestWin": 30.71999999999997,
       "closestWin": 27.159999999999997,
-      "longestWinStreak": 1,
+      "longestWinStreak": 2,
       "currentStreak": {
-        "type": "LOSS",
-        "length": 1
+        "type": "WIN",
+        "length": 2
       },
       "matchups": [
         {
@@ -5742,23 +5742,23 @@
             "teamId": 3,
             "teamName": "FC Baseball",
             "owner": "Bethany Bingert",
-            "score": 141.64,
+            "score": 235.62,
             "weeklyScores": [
               141.64,
-              0.0
+              93.98
             ]
           },
           "away": {
             "teamId": 9,
             "teamName": "Why Was I on the 415 Shuttle?",
             "owner": "Daniel Keating",
-            "score": 106.36,
+            "score": 266.34,
             "weeklyScores": [
               106.36,
-              0.0
+              159.98
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -9205,23 +9205,23 @@
       ]
     },
     "Bill Solecki": {
-      "wins": 12,
-      "losses": 11,
+      "wins": 13,
+      "losses": 10,
       "ties": 0,
-      "winPercentage": 0.5217391304347826,
+      "winPercentage": 0.5652173913043478,
       "totalGames": 23,
-      "pointsFor": 3346.84,
-      "pointsAgainst": 3270.9800000000005,
-      "avgPointsFor": 115.40827586206898,
-      "avgPointsAgainst": 112.79241379310346,
+      "pointsFor": 3534.0600000000004,
+      "pointsAgainst": 3421.6600000000003,
+      "avgPointsFor": 121.86413793103448,
+      "avgPointsAgainst": 117.98827586206897,
       "highestScore": 198.24,
-      "lowestScore": 0.0,
+      "lowestScore": 62.2,
       "biggestWin": 67.07999999999998,
       "closestWin": 6.180000000000007,
       "longestWinStreak": 9,
       "currentStreak": {
-        "type": "LOSS",
-        "length": 3
+        "type": "WIN",
+        "length": 1
       },
       "matchups": [
         {
@@ -9891,23 +9891,23 @@
             "teamId": 1,
             "teamName": "Kraft Mc-njigba Chase",
             "owner": "Bill Solecki",
-            "score": 176.74,
+            "score": 327.42,
             "weeklyScores": [
               176.74,
-              0.0
+              150.68
             ]
           },
           "away": {
             "teamId": 2,
             "teamName": "Waddle and Come Chase Maye",
             "owner": "Mike Kovacs",
-            "score": 151.08,
+            "score": 338.3,
             "weeklyScores": [
               151.08,
-              0.0
+              187.22
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -20287,12 +20287,12 @@
       "ties": 0,
       "winPercentage": 0.4090909090909091,
       "totalGames": 22,
-      "pointsFor": 2841.1800000000003,
-      "pointsAgainst": 2951.7799999999997,
-      "avgPointsFor": 113.64720000000001,
-      "avgPointsAgainst": 118.07119999999999,
+      "pointsFor": 2999.2200000000003,
+      "pointsAgainst": 3130.66,
+      "avgPointsFor": 119.96880000000002,
+      "avgPointsAgainst": 125.2264,
       "highestScore": 213.28,
-      "lowestScore": 0.0,
+      "lowestScore": 66.22,
       "biggestWin": 58.66,
       "closestWin": 15.0,
       "longestWinStreak": 3,
@@ -20930,20 +20930,20 @@
             "teamId": 5,
             "teamName": "LOOK AT THIS GRAPH",
             "owner": "Ben Bingert",
-            "score": 153.56,
+            "score": 311.6,
             "weeklyScores": [
               153.56,
-              0.0
+              158.04
             ]
           },
           "away": {
             "teamId": 7,
             "teamName": "Titty Sprinkles",
             "owner": "Carl Cummins",
-            "score": 178.66,
+            "score": 357.54,
             "weeklyScores": [
               178.66,
-              0.0
+              178.88
             ]
           },
           "winner": "AWAY"
@@ -27981,23 +27981,23 @@
       ]
     },
     "Joe Jaramillo": {
-      "wins": 9,
-      "losses": 7,
+      "wins": 8,
+      "losses": 8,
       "ties": 0,
-      "winPercentage": 0.5625,
+      "winPercentage": 0.5,
       "totalGames": 16,
-      "pointsFor": 2049.12,
-      "pointsAgainst": 2095.3199999999997,
-      "avgPointsFor": 113.83999999999999,
-      "avgPointsAgainst": 116.4066666666667,
+      "pointsFor": 2158.56,
+      "pointsAgainst": 2231.12,
+      "avgPointsFor": 119.92,
+      "avgPointsAgainst": 123.95111111111116,
       "highestScore": 165.8,
-      "lowestScore": 0.0,
+      "lowestScore": 83.48,
       "biggestWin": 55.480000000000004,
       "closestWin": 2.5,
       "longestWinStreak": 4,
       "currentStreak": {
-        "type": "WIN",
-        "length": 1
+        "type": "LOSS",
+        "length": 2
       },
       "matchups": [
         {
@@ -28452,23 +28452,23 @@
             "teamId": 6,
             "teamName": "We Tried Our Best",
             "owner": "Pete Solecki",
-            "score": 165.8,
+            "score": 275.24,
             "weeklyScores": [
               165.8,
-              0.0
+              109.44
             ]
           },
           "away": {
             "teamId": 4,
             "teamName": "Fran Tarkenton",
             "owner": "Joe Jaramillo",
-            "score": 160.26,
+            "score": 296.06,
             "weeklyScores": [
               160.26,
-              0.0
+              135.8
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -31196,12 +31196,12 @@
       "ties": 0,
       "winPercentage": 0.5909090909090909,
       "totalGames": 22,
-      "pointsFor": 2951.7799999999997,
-      "pointsAgainst": 2841.1800000000003,
-      "avgPointsFor": 118.07119999999999,
-      "avgPointsAgainst": 113.64720000000001,
+      "pointsFor": 3130.66,
+      "pointsAgainst": 2999.2200000000003,
+      "avgPointsFor": 125.2264,
+      "avgPointsAgainst": 119.96880000000002,
       "highestScore": 183.22,
-      "lowestScore": 0.0,
+      "lowestScore": 75.42,
       "biggestWin": 83.82,
       "closestWin": 1.5,
       "longestWinStreak": 7,
@@ -31839,20 +31839,20 @@
             "teamId": 5,
             "teamName": "LOOK AT THIS GRAPH",
             "owner": "Ben Bingert",
-            "score": 153.56,
+            "score": 311.6,
             "weeklyScores": [
               153.56,
-              0.0
+              158.04
             ]
           },
           "away": {
             "teamId": 7,
             "teamName": "Titty Sprinkles",
             "owner": "Carl Cummins",
-            "score": 178.66,
+            "score": 357.54,
             "weeklyScores": [
               178.66,
-              0.0
+              178.88
             ]
           },
           "winner": "AWAY"
@@ -36121,23 +36121,23 @@
       ]
     },
     "Mike Kovacs": {
-      "wins": 11,
-      "losses": 12,
+      "wins": 10,
+      "losses": 13,
       "ties": 0,
-      "winPercentage": 0.4782608695652174,
+      "winPercentage": 0.43478260869565216,
       "totalGames": 23,
-      "pointsFor": 3270.9800000000005,
-      "pointsAgainst": 3346.84,
-      "avgPointsFor": 112.79241379310346,
-      "avgPointsAgainst": 115.40827586206898,
+      "pointsFor": 3421.6600000000003,
+      "pointsAgainst": 3534.0600000000004,
+      "avgPointsFor": 117.98827586206897,
+      "avgPointsAgainst": 121.86413793103448,
       "highestScore": 180.84,
-      "lowestScore": 0.0,
+      "lowestScore": 57.4,
       "biggestWin": 56.86,
       "closestWin": 1.740000000000009,
       "longestWinStreak": 4,
       "currentStreak": {
-        "type": "WIN",
-        "length": 3
+        "type": "LOSS",
+        "length": 1
       },
       "matchups": [
         {
@@ -36807,23 +36807,23 @@
             "teamId": 1,
             "teamName": "Kraft Mc-njigba Chase",
             "owner": "Bill Solecki",
-            "score": 176.74,
+            "score": 327.42,
             "weeklyScores": [
               176.74,
-              0.0
+              150.68
             ]
           },
           "away": {
             "teamId": 2,
             "teamName": "Waddle and Come Chase Maye",
             "owner": "Mike Kovacs",
-            "score": 151.08,
+            "score": 338.3,
             "weeklyScores": [
               151.08,
-              0.0
+              187.22
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -46212,14 +46212,14 @@
       "ties": 0,
       "winPercentage": 0.5,
       "totalGames": 2,
-      "pointsFor": 242.28,
-      "pointsAgainst": 287.15999999999997,
-      "avgPointsFor": 80.76,
-      "avgPointsAgainst": 95.71999999999998,
-      "highestScore": 125.7,
-      "lowestScore": 0.0,
-      "biggestWin": 11.320000000000007,
-      "closestWin": 11.320000000000007,
+      "pointsFor": 372.88,
+      "pointsAgainst": 424.36,
+      "avgPointsFor": 124.29333333333334,
+      "avgPointsAgainst": 141.45333333333332,
+      "highestScore": 130.6,
+      "lowestScore": 116.58,
+      "biggestWin": 4.719999999999999,
+      "closestWin": 4.719999999999999,
       "longestWinStreak": 1,
       "currentStreak": {
         "type": "WIN",
@@ -46269,20 +46269,20 @@
             "teamId": 10,
             "teamName": "Pop Rockin' Beats",
             "owner": "Randell Crawford",
-            "score": 125.7,
+            "score": 256.3,
             "weeklyScores": [
               125.7,
-              0.0
+              130.6
             ]
           },
           "away": {
             "teamId": 8,
             "teamName": "Lights, Camera, NO Jackson",
             "owner": "Nikkole Cummins",
-            "score": 114.38,
+            "score": 251.58,
             "weeklyScores": [
               114.38,
-              0.0
+              137.2
             ]
           },
           "winner": "HOME"
@@ -48414,23 +48414,23 @@
       ]
     },
     "Pete Solecki": {
-      "wins": 7,
-      "losses": 9,
+      "wins": 8,
+      "losses": 8,
       "ties": 0,
-      "winPercentage": 0.4375,
+      "winPercentage": 0.5,
       "totalGames": 16,
-      "pointsFor": 2095.3199999999997,
-      "pointsAgainst": 2049.12,
-      "avgPointsFor": 116.4066666666667,
-      "avgPointsAgainst": 113.83999999999999,
+      "pointsFor": 2231.12,
+      "pointsAgainst": 2158.56,
+      "avgPointsFor": 123.95111111111116,
+      "avgPointsAgainst": 119.92,
       "highestScore": 162.18,
-      "lowestScore": 0.0,
+      "lowestScore": 75.24,
       "biggestWin": 49.860000000000014,
       "closestWin": 14.280000000000001,
       "longestWinStreak": 4,
       "currentStreak": {
-        "type": "LOSS",
-        "length": 1
+        "type": "WIN",
+        "length": 2
       },
       "matchups": [
         {
@@ -48885,23 +48885,23 @@
             "teamId": 6,
             "teamName": "We Tried Our Best",
             "owner": "Pete Solecki",
-            "score": 165.8,
+            "score": 275.24,
             "weeklyScores": [
               165.8,
-              0.0
+              109.44
             ]
           },
           "away": {
             "teamId": 4,
             "teamName": "Fran Tarkenton",
             "owner": "Joe Jaramillo",
-            "score": 160.26,
+            "score": 296.06,
             "weeklyScores": [
               160.26,
-              0.0
+              135.8
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -56499,23 +56499,23 @@
   },
   "Bethany Bingert": {
     "Daniel Keating": {
-      "wins": 1,
-      "losses": 1,
+      "wins": 0,
+      "losses": 2,
       "ties": 0,
-      "winPercentage": 0.5,
+      "winPercentage": 0.0,
       "totalGames": 2,
-      "pointsFor": 261.48,
-      "pointsAgainst": 253.36,
-      "avgPointsFor": 87.16000000000001,
-      "avgPointsAgainst": 84.45333333333333,
+      "pointsFor": 355.46000000000004,
+      "pointsAgainst": 413.34,
+      "avgPointsFor": 118.48666666666668,
+      "avgPointsAgainst": 137.78,
       "highestScore": 141.64,
-      "lowestScore": 0.0,
-      "biggestWin": 35.27999999999999,
-      "closestWin": 35.27999999999999,
-      "longestWinStreak": 1,
+      "lowestScore": 93.98,
+      "biggestWin": 0,
+      "closestWin": 0,
+      "longestWinStreak": 0,
       "currentStreak": {
-        "type": "WIN",
-        "length": 1
+        "type": "LOSS",
+        "length": 2
       },
       "matchups": [
         {
@@ -56561,23 +56561,23 @@
             "teamId": 3,
             "teamName": "FC Baseball",
             "owner": "Bethany Bingert",
-            "score": 141.64,
+            "score": 235.62,
             "weeklyScores": [
               141.64,
-              0.0
+              93.98
             ]
           },
           "away": {
             "teamId": 9,
             "teamName": "Why Was I on the 415 Shuttle?",
             "owner": "Daniel Keating",
-            "score": 106.36,
+            "score": 266.34,
             "weeklyScores": [
               106.36,
-              0.0
+              159.98
             ]
           },
-          "winner": "HOME"
+          "winner": "AWAY"
         }
       ]
     },
@@ -57506,12 +57506,12 @@
       "ties": 0,
       "winPercentage": 0.5,
       "totalGames": 2,
-      "pointsFor": 287.15999999999997,
-      "pointsAgainst": 242.28,
-      "avgPointsFor": 95.71999999999998,
-      "avgPointsAgainst": 80.76,
+      "pointsFor": 424.36,
+      "pointsAgainst": 372.88,
+      "avgPointsFor": 141.45333333333332,
+      "avgPointsAgainst": 124.29333333333334,
       "highestScore": 172.78,
-      "lowestScore": 0.0,
+      "lowestScore": 114.38,
       "biggestWin": 56.2,
       "closestWin": 56.2,
       "longestWinStreak": 1,
@@ -57563,20 +57563,20 @@
             "teamId": 10,
             "teamName": "Pop Rockin' Beats",
             "owner": "Randell Crawford",
-            "score": 125.7,
+            "score": 256.3,
             "weeklyScores": [
               125.7,
-              0.0
+              130.6
             ]
           },
           "away": {
             "teamId": 8,
             "teamName": "Lights, Camera, NO Jackson",
             "owner": "Nikkole Cummins",
-            "score": 114.38,
+            "score": 251.58,
             "weeklyScores": [
               114.38,
-              0.0
+              137.2
             ]
           },
           "winner": "HOME"

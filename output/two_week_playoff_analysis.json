@@ -4,13 +4,13 @@
       "matchups": 123,
       "week1Ties": 0,
       "decidedAfterWeek1": 123,
-      "comebacks": 28,
-      "held": 95,
+      "comebacks": 31,
+      "held": 92,
       "tiedOverall": 0,
-      "comebackRate": 0.22764227642276422,
+      "comebackRate": 0.25203252032520324,
       "avgWeek1Lead": 28.805691056910565,
-      "avgLeadOvercome": 15.342857142857145,
-      "avgLeadHeld": 32.77368421052632,
+      "avgLeadOvercome": 16.002580645161295,
+      "avgLeadHeld": 33.11978260869565,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -27,13 +27,13 @@
       "matchups": 38,
       "week1Ties": 0,
       "decidedAfterWeek1": 38,
-      "comebacks": 12,
-      "held": 26,
+      "comebacks": 13,
+      "held": 25,
       "tiedOverall": 0,
-      "comebackRate": 0.3157894736842105,
+      "comebackRate": 0.34210526315789475,
       "avgWeek1Lead": 29.78368421052631,
-      "avgLeadOvercome": 14.008333333333335,
-      "avgLeadHeld": 37.06461538461539,
+      "avgLeadOvercome": 14.904615384615386,
+      "avgLeadHeld": 37.5208,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -50,13 +50,13 @@
       "matchups": 85,
       "week1Ties": 0,
       "decidedAfterWeek1": 85,
-      "comebacks": 16,
-      "held": 69,
+      "comebacks": 18,
+      "held": 67,
       "tiedOverall": 0,
-      "comebackRate": 0.18823529411764706,
+      "comebackRate": 0.21176470588235294,
       "avgWeek1Lead": 28.36847058823531,
-      "avgLeadOvercome": 16.343750000000004,
-      "avgLeadHeld": 31.156811594202914,
+      "avgLeadOvercome": 16.795555555555563,
+      "avgLeadHeld": 31.47761194029852,
       "largestComeback": {
         "year": 2022,
         "weeks": [
@@ -171,8 +171,8 @@
       "year": 2026,
       "matchups": 5,
       "week1Ties": 0,
-      "comebacks": 0,
-      "held": 5,
+      "comebacks": 3,
+      "held": 2,
       "tiedOverall": 0
     }
   ],
@@ -4205,22 +4205,22 @@
         "teamName": "Pop Rockin' Beats",
         "teamId": 10,
         "week1": 125.7,
-        "week2": 0.0,
-        "total": 125.7
+        "week2": 130.6,
+        "total": 256.3
       },
       "away": {
         "owner": "Nikkole Cummins",
         "teamName": "Lights, Camera, NO Jackson",
         "teamId": 8,
         "week1": 114.38,
-        "week2": 0.0,
-        "total": 114.38
+        "week2": 137.2,
+        "total": 251.58
       },
       "week1Leader": "home",
       "winner": "home",
       "week1Lead": 11.32,
-      "week2Swing": 0.0,
-      "finalMargin": 11.32,
+      "week2Swing": 6.6,
+      "finalMargin": 4.72,
       "outcome": "HELD"
     },
     {
@@ -4239,23 +4239,23 @@
         "teamName": "Kraft Mc-njigba Chase",
         "teamId": 1,
         "week1": 176.74,
-        "week2": 0.0,
-        "total": 176.74
+        "week2": 150.68,
+        "total": 327.42
       },
       "away": {
         "owner": "Mike Kovacs",
         "teamName": "Waddle and Come Chase Maye",
         "teamId": 2,
         "week1": 151.08,
-        "week2": 0.0,
-        "total": 151.08
+        "week2": 187.22,
+        "total": 338.3
       },
       "week1Leader": "home",
-      "winner": "home",
+      "winner": "away",
       "week1Lead": 25.66,
-      "week2Swing": 0.0,
-      "finalMargin": 25.66,
-      "outcome": "HELD"
+      "week2Swing": 36.54,
+      "finalMargin": 10.88,
+      "outcome": "COMEBACK"
     },
     {
       "year": 2026,
@@ -4273,23 +4273,23 @@
         "teamName": "FC Baseball",
         "teamId": 3,
         "week1": 141.64,
-        "week2": 0.0,
-        "total": 141.64
+        "week2": 93.98,
+        "total": 235.62
       },
       "away": {
         "owner": "Daniel Keating",
         "teamName": "Why Was I on the 415 Shuttle?",
         "teamId": 9,
         "week1": 106.36,
-        "week2": 0.0,
-        "total": 106.36
+        "week2": 159.98,
+        "total": 266.34
       },
       "week1Leader": "home",
-      "winner": "home",
+      "winner": "away",
       "week1Lead": 35.28,
-      "week2Swing": 0.0,
-      "finalMargin": 35.28,
-      "outcome": "HELD"
+      "week2Swing": 66.0,
+      "finalMargin": 30.72,
+      "outcome": "COMEBACK"
     },
     {
       "year": 2026,
@@ -4307,22 +4307,22 @@
         "teamName": "LOOK AT THIS GRAPH",
         "teamId": 5,
         "week1": 153.56,
-        "week2": 0.0,
-        "total": 153.56
+        "week2": 158.04,
+        "total": 311.6
       },
       "away": {
         "owner": "Carl Cummins",
         "teamName": "Titty Sprinkles",
         "teamId": 7,
         "week1": 178.66,
-        "week2": 0.0,
-        "total": 178.66
+        "week2": 178.88,
+        "total": 357.54
       },
       "week1Leader": "away",
       "winner": "away",
       "week1Lead": 25.1,
-      "week2Swing": 0.0,
-      "finalMargin": 25.1,
+      "week2Swing": -20.84,
+      "finalMargin": 45.94,
       "outcome": "HELD"
     },
     {
@@ -4341,23 +4341,23 @@
         "teamName": "We Tried Our Best",
         "teamId": 6,
         "week1": 165.8,
-        "week2": 0.0,
-        "total": 165.8
+        "week2": 109.44,
+        "total": 275.24
       },
       "away": {
         "owner": "Joe Jaramillo",
         "teamName": "Fran Tarkenton",
         "teamId": 4,
         "week1": 160.26,
-        "week2": 0.0,
-        "total": 160.26
+        "week2": 135.8,
+        "total": 296.06
       },
       "week1Leader": "home",
-      "winner": "home",
+      "winner": "away",
       "week1Lead": 5.54,
-      "week2Swing": 0.0,
-      "finalMargin": 5.54,
-      "outcome": "HELD"
+      "week2Swing": 26.36,
+      "finalMargin": 20.82,
+      "outcome": "COMEBACK"
     }
   ],
   "meta": {

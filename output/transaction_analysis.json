@@ -4643,6 +4643,14 @@
             ]
           },
           {
+            "player": "Jason Sanders",
+            "teamCount": 2,
+            "teams": [
+              "Bethany Bingert",
+              "Carl Cummins"
+            ]
+          },
+          {
             "player": "Fernando Mendoza",
             "teamCount": 2,
             "teams": [
@@ -4693,7 +4701,7 @@
         ],
         "teamTally": {
           "Nikkole Cummins": 6,
-          "Carl Cummins": 4,
+          "Carl Cummins": 5,
           "Joe Jaramillo": 6,
           "Pete Solecki": 3,
           "Bethany Bingert": 4,
@@ -4707,7 +4715,7 @@
       }
     },
     "allTimeTeamTally": {
-      "Carl Cummins": 57,
+      "Carl Cummins": 58,
       "Daniel Keating": 81,
       "Ray Engleking": 34,
       "Bill Solecki": 80,
