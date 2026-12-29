@@ -463,11 +463,10 @@
     "mostWeeklyLowScores": {
       "owner": "Pete Solecki",
       "owners": [
-        "Pete Solecki",
-        "Sal DeRose"
+        "Pete Solecki"
       ],
-      "count": 28,
-      "tied": true
+      "count": 29,
+      "tied": false
     }
   },
   "regularSeason": {

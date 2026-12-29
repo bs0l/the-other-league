@@ -114,11 +114,11 @@
     ],
     "2026": [
       {
-        "player": "Geno Smith",
-        "count": 5
+        "player": "Chiefs D/ST",
+        "count": 6
       },
       {
-        "player": "Chiefs D/ST",
+        "player": "Geno Smith",
         "count": 5
       },
       {
@@ -1169,7 +1169,7 @@
       "Mike Kovacs": [
         {
           "player": "Chiefs D/ST",
-          "count": 2
+          "count": 3
         },
         {
           "player": "Cam Ward",
@@ -4555,6 +4555,14 @@
             ]
           },
           {
+            "player": "Matt Gay",
+            "teamCount": 2,
+            "teams": [
+              "Daniel Keating",
+              "Bill Solecki"
+            ]
+          },
+          {
             "player": "Patriots D/ST",
             "teamCount": 2,
             "teams": [
@@ -4705,7 +4713,7 @@
           "Joe Jaramillo": 6,
           "Pete Solecki": 3,
           "Bethany Bingert": 4,
-          "Bill Solecki": 7,
+          "Bill Solecki": 8,
           "Daniel Keating": 9,
           "Mike Kovacs": 6,
           "Ben Bingert": 5,
@@ -4718,7 +4726,7 @@
       "Carl Cummins": 58,
       "Daniel Keating": 81,
       "Ray Engleking": 34,
-      "Bill Solecki": 80,
+      "Bill Solecki": 81,
       "Mike Kovacs": 60,
       "Pete Solecki": 35,
       "Sal DeRose": 30,
